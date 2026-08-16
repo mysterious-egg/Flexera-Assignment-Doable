@@ -1,0 +1,49 @@
+Year,Geography,Grade_Group,School_Type,Metric,Percentage
+2020,India Rural,Std I-II,Govt,Has textbooks for current grade,79.8
+2020,India Rural,Std I-II,Private,Has textbooks for current grade,69.7
+2020,India Rural,Std I-II,Govt & Pvt,Has textbooks for current grade,76.2
+2020,India Rural,Std III-V,Govt,Has textbooks for current grade,85.5
+2020,India Rural,Std III-V,Private,Has textbooks for current grade,72.0
+2020,India Rural,Std III-V,Govt & Pvt,Has textbooks for current grade,81.4
+2020,India Rural,Std VI-VIII,Govt,Has textbooks for current grade,86.3
+2020,India Rural,Std VI-VIII,Private,Has textbooks for current grade,73.7
+2020,India Rural,Std VI-VIII,Govt & Pvt,Has textbooks for current grade,82.8
+2020,India Rural,Std IX & above,Govt,Has textbooks for current grade,82.7
+2020,India Rural,Std IX & above,Private,Has textbooks for current grade,73.5
+2020,India Rural,Std IX & above,Govt & Pvt,Has textbooks for current grade,80.0
+2020,India Rural,All,Govt,Has textbooks for current grade,84.1
+2020,India Rural,All,Private,Has textbooks for current grade,72.2
+2020,India Rural,All,Govt & Pvt,Has textbooks for current grade,80.5
+2020,India Rural,All,Govt,Has smartphone available at home,56.4
+2020,India Rural,All,Private,Has smartphone available at home,74.2
+2020,India Rural,All,Govt & Pvt,Has smartphone available at home,61.8
+2020,India Rural,Std I-II,Govt,Receives help from family while studying at home,78.6
+2020,India Rural,Std I-II,Private,Receives help from family while studying at home,86.7
+2020,India Rural,Std I-II,Govt & Pvt,Receives help from family while studying at home,81.5
+2020,India Rural,Std III-V,Govt,Receives help from family while studying at home,75.3
+2020,India Rural,Std III-V,Private,Receives help from family while studying at home,81.7
+2020,India Rural,Std III-V,Govt & Pvt,Receives help from family while studying at home,77.3
+2020,India Rural,Std VI-VIII,Govt,Receives help from family while studying at home,70.8
+2020,India Rural,Std VI-VIII,Private,Receives help from family while studying at home,79.1
+2020,India Rural,Std VI-VIII,Govt & Pvt,Receives help from family while studying at home,73.1
+2020,India Rural,Std IX & above,Govt,Receives help from family while studying at home,66.9
+2020,India Rural,Std IX & above,Private,Receives help from family while studying at home,71.7
+2020,India Rural,Std IX & above,Govt & Pvt,Receives help from family while studying at home,68.3
+2020,India Rural,All,Govt,Receives help from family while studying at home,72.6
+2020,India Rural,All,Private,Receives help from family while studying at home,80.0
+2020,India Rural,All,Govt & Pvt,Receives help from family while studying at home,74.9
+2020,India Rural,Std I-II,Govt,Received learning materials/activities during reference week,27.9
+2020,India Rural,Std I-II,Private,Received learning materials/activities during reference week,35.8
+2020,India Rural,Std I-II,Govt & Pvt,Received learning materials/activities during reference week,30.8
+2020,India Rural,Std III-V,Govt,Received learning materials/activities during reference week,33.7
+2020,India Rural,Std III-V,Private,Received learning materials/activities during reference week,40.4
+2020,India Rural,Std III-V,Govt & Pvt,Received learning materials/activities during reference week,35.8
+2020,India Rural,Std VI-VIII,Govt,Received learning materials/activities during reference week,35.4
+2020,India Rural,Std VI-VIII,Private,Received learning materials/activities during reference week,42.7
+2020,India Rural,Std VI-VIII,Govt & Pvt,Received learning materials/activities during reference week,37.4
+2020,India Rural,Std IX & above,Govt,Received learning materials/activities during reference week,34.8
+2020,India Rural,Std IX & above,Private,Received learning materials/activities during reference week,43.4
+2020,India Rural,Std IX & above,Govt & Pvt,Received learning materials/activities during reference week,37.3
+2020,India Rural,All,Govt,Received learning materials/activities during reference week,33.5
+2020,India Rural,All,Private,Received learning materials/activities during reference week,40.6
+2020,India Rural,All,Govt & Pvt,Received learning materials/activities during reference week,35.6

@@ -1,0 +1,331 @@
+Year,State,Grade,Subject,Indicator,Percentage
+2022,Andhra Pradesh,Std III,Reading,Can read Std II level text,10.5
+2022,Arunachal Pradesh,Std III,Reading,Can read Std II level text,3.5
+2022,Assam,Std III,Reading,Can read Std II level text,10.1
+2022,Bihar,Std III,Reading,Can read Std II level text,12.9
+2022,Chhattisgarh,Std III,Reading,Can read Std II level text,20.7
+2022,Gujarat,Std III,Reading,Can read Std II level text,23.2
+2022,Haryana,Std III,Reading,Can read Std II level text,21.2
+2022,Himachal Pradesh,Std III,Reading,Can read Std II level text,23.0
+2022,Jammu and Kashmir,Std III,Reading,Can read Std II level text,4.3
+2022,Jharkhand,Std III,Reading,Can read Std II level text,9.5
+2022,Karnataka,Std III,Reading,Can read Std II level text,7.7
+2022,Kerala,Std III,Reading,Can read Std II level text,31.6
+2022,Madhya Pradesh,Std III,Reading,Can read Std II level text,7.9
+2022,Maharashtra,Std III,Reading,Can read Std II level text,26.1
+2022,Manipur,Std III,Reading,Can read Std II level text,23.3
+2022,Meghalaya,Std III,Reading,Can read Std II level text,10.7
+2022,Mizoram,Std III,Reading,Can read Std II level text,13.2
+2022,Nagaland,Std III,Reading,Can read Std II level text,9.1
+2022,Odisha,Std III,Reading,Can read Std II level text,26.7
+2022,Punjab,Std III,Reading,Can read Std II level text,26.3
+2022,Rajasthan,Std III,Reading,Can read Std II level text,7.7
+2022,Sikkim,Std III,Reading,Can read Std II level text,14.7
+2022,Tamil Nadu,Std III,Reading,Can read Std II level text,4.7
+2022,Telangana,Std III,Reading,Can read Std II level text,6.3
+2022,Tripura,Std III,Reading,Can read Std II level text,15.3
+2022,Uttar Pradesh,Std III,Reading,Can read Std II level text,16.4
+2022,Uttarakhand,Std III,Reading,Can read Std II level text,22.1
+2022,West Bengal,Std III,Reading,Can read Std II level text,32.6
+2022,Andhra Pradesh,Std III,Arithmetic,Can do at least subtraction,29.2
+2022,Arunachal Pradesh,Std III,Arithmetic,Can do at least subtraction,29.4
+2022,Assam,Std III,Arithmetic,Can do at least subtraction,15.8
+2022,Bihar,Std III,Arithmetic,Can do at least subtraction,21.2
+2022,Chhattisgarh,Std III,Arithmetic,Can do at least subtraction,16.0
+2022,Gujarat,Std III,Arithmetic,Can do at least subtraction,22.9
+2022,Haryana,Std III,Arithmetic,Can do at least subtraction,26.1
+2022,Himachal Pradesh,Std III,Arithmetic,Can do at least subtraction,31.3
+2022,Jammu and Kashmir,Std III,Arithmetic,Can do at least subtraction,26.1
+2022,Jharkhand,Std III,Arithmetic,Can do at least subtraction,16.3
+2022,Karnataka,Std III,Arithmetic,Can do at least subtraction,19.6
+2022,Kerala,Std III,Arithmetic,Can do at least subtraction,32.7
+2022,Madhya Pradesh,Std III,Arithmetic,Can do at least subtraction,9.5
+2022,Maharashtra,Std III,Arithmetic,Can do at least subtraction,18.5
+2022,Manipur,Std III,Arithmetic,Can do at least subtraction,56.2
+2022,Meghalaya,Std III,Arithmetic,Can do at least subtraction,15.3
+2022,Mizoram,Std III,Arithmetic,Can do at least subtraction,35.3
+2022,Nagaland,Std III,Arithmetic,Can do at least subtraction,27.7
+2022,Odisha,Std III,Arithmetic,Can do at least subtraction,26.8
+2022,Punjab,Std III,Arithmetic,Can do at least subtraction,31.1
+2022,Rajasthan,Std III,Arithmetic,Can do at least subtraction,4.9
+2022,Sikkim,Std III,Arithmetic,Can do at least subtraction,36.1
+2022,Tamil Nadu,Std III,Arithmetic,Can do at least subtraction,9.3
+2022,Telangana,Std III,Arithmetic,Can do at least subtraction,27.2
+2022,Tripura,Std III,Arithmetic,Can do at least subtraction,29.0
+2022,Uttar Pradesh,Std III,Arithmetic,Can do at least subtraction,19.7
+2022,Uttarakhand,Std III,Arithmetic,Can do at least subtraction,14.4
+2022,West Bengal,Std III,Arithmetic,Can do at least subtraction,32.4
+2022,Andhra Pradesh,Std V,Reading,Can read Std II level text,37.9
+2022,Arunachal Pradesh,Std V,Reading,Can read Std II level text,30.5
+2022,Assam,Std V,Reading,Can read Std II level text,29.2
+2022,Bihar,Std V,Reading,Can read Std II level text,37.1
+2022,Chhattisgarh,Std V,Reading,Can read Std II level text,52.7
+2022,Gujarat,Std V,Reading,Can read Std II level text,33.9
+2022,Haryana,Std V,Reading,Can read Std II level text,46.8
+2022,Himachal Pradesh,Std V,Reading,Can read Std II level text,60.2
+2022,Jammu and Kashmir,Std V,Reading,Can read Std II level text,18.1
+2022,Jharkhand,Std V,Reading,Can read Std II level text,31.6
+2022,Karnataka,Std V,Reading,Can read Std II level text,29.2
+2022,Kerala,Std V,Reading,Can read Std II level text,61.9
+2022,Madhya Pradesh,Std V,Reading,Can read Std II level text,29.2
+2022,Maharashtra,Std V,Reading,Can read Std II level text,55.7
+2022,Manipur,Std V,Reading,Can read Std II level text,64.4
+2022,Meghalaya,Std V,Reading,Can read Std II level text,29.1
+2022,Mizoram,Std V,Reading,Can read Std II level text,46.4
+2022,Nagaland,Std V,Reading,Can read Std II level text,28.9
+2022,Odisha,Std V,Reading,Can read Std II level text,50.4
+2022,Punjab,Std V,Reading,Can read Std II level text,59.4
+2022,Rajasthan,Std V,Reading,Can read Std II level text,31.5
+2022,Sikkim,Std V,Reading,Can read Std II level text,26.0
+2022,Tamil Nadu,Std V,Reading,Can read Std II level text,26.0
+2022,Telangana,Std V,Reading,Can read Std II level text,31.6
+2022,Tripura,Std V,Reading,Can read Std II level text,42.7
+2022,Uttar Pradesh,Std V,Reading,Can read Std II level text,38.3
+2022,Uttarakhand,Std V,Reading,Can read Std II level text,47.7
+2022,West Bengal,Std V,Reading,Can read Std II level text,47.1
+2022,Andhra Pradesh,Std V,Arithmetic,Can do division,27.3
+2022,Arunachal Pradesh,Std V,Arithmetic,Can do division,19.5
+2022,Assam,Std V,Arithmetic,Can do division,10.1
+2022,Bihar,Std V,Arithmetic,Can do division,30.0
+2022,Chhattisgarh,Std V,Arithmetic,Can do division,22.8
+2022,Gujarat,Std V,Arithmetic,Can do division,14.5
+2022,Haryana,Std V,Arithmetic,Can do division,27.6
+2022,Himachal Pradesh,Std V,Arithmetic,Can do division,38.1
+2022,Jammu and Kashmir,Std V,Arithmetic,Can do division,14.0
+2022,Jharkhand,Std V,Arithmetic,Can do division,20.8
+2022,Karnataka,Std V,Arithmetic,Can do division,12.0
+2022,Kerala,Std V,Arithmetic,Can do division,20.2
+2022,Madhya Pradesh,Std V,Arithmetic,Can do division,15.7
+2022,Maharashtra,Std V,Arithmetic,Can do division,20.1
+2022,Manipur,Std V,Arithmetic,Can do division,45.2
+2022,Meghalaya,Std V,Arithmetic,Can do division,10.1
+2022,Mizoram,Std V,Arithmetic,Can do division,14.8
+2022,Nagaland,Std V,Arithmetic,Can do division,8.9
+2022,Odisha,Std V,Arithmetic,Can do division,26.1
+2022,Punjab,Std V,Arithmetic,Can do division,33.3
+2022,Rajasthan,Std V,Arithmetic,Can do division,6.3
+2022,Sikkim,Std V,Arithmetic,Can do division,12.7
+2022,Tamil Nadu,Std V,Arithmetic,Can do division,14.7
+2022,Telangana,Std V,Arithmetic,Can do division,21.5
+2022,Tripura,Std V,Arithmetic,Can do division,13.4
+2022,Uttar Pradesh,Std V,Arithmetic,Can do division,24.5
+2022,Uttarakhand,Std V,Arithmetic,Can do division,23.3
+2022,West Bengal,Std V,Arithmetic,Can do division,26.9
+2022,Andhra Pradesh,Std VIII,Reading,Can read Std II level text,64.7
+2022,Arunachal Pradesh,Std VIII,Reading,Can read Std II level text,69.6
+2022,Assam,Std VIII,Reading,Can read Std II level text,63.6
+2022,Bihar,Std VIII,Reading,Can read Std II level text,69.7
+2022,Chhattisgarh,Std VIII,Reading,Can read Std II level text,81.1
+2022,Gujarat,Std VIII,Reading,Can read Std II level text,52.1
+2022,Haryana,Std VIII,Reading,Can read Std II level text,72.5
+2022,Himachal Pradesh,Std VIII,Reading,Can read Std II level text,87.6
+2022,Jammu and Kashmir,Std VIII,Reading,Can read Std II level text,50.2
+2022,Jharkhand,Std VIII,Reading,Can read Std II level text,62.7
+2022,Karnataka,Std VIII,Reading,Can read Std II level text,58.7
+2022,Kerala,Std VIII,Reading,Can read Std II level text,81.8
+2022,Madhya Pradesh,Std VIII,Reading,Can read Std II level text,60.2
+2022,Maharashtra,Std VIII,Reading,Can read Std II level text,75.2
+2022,Manipur,Std VIII,Reading,Can read Std II level text,77.5
+2022,Meghalaya,Std VIII,Reading,Can read Std II level text,73.3
+2022,Mizoram,Std VIII,Reading,Can read Std II level text,86.0
+2022,Nagaland,Std VIII,Reading,Can read Std II level text,79.1
+2022,Odisha,Std VIII,Reading,Can read Std II level text,73.2
+2022,Punjab,Std VIII,Reading,Can read Std II level text,82.6
+2022,Rajasthan,Std VIII,Reading,Can read Std II level text,67.1
+2022,Sikkim,Std VIII,Reading,Can read Std II level text,65.9
+2022,Tamil Nadu,Std VIII,Reading,Can read Std II level text,62.8
+2022,Telangana,Std VIII,Reading,Can read Std II level text,58.1
+2022,Tripura,Std VIII,Reading,Can read Std II level text,65.5
+2022,Uttar Pradesh,Std VIII,Reading,Can read Std II level text,62.6
+2022,Uttarakhand,Std VIII,Reading,Can read Std II level text,81.0
+2022,West Bengal,Std VIII,Reading,Can read Std II level text,69.8
+2022,Andhra Pradesh,Std VIII,Arithmetic,Can do division,51.8
+2022,Arunachal Pradesh,Std VIII,Arithmetic,Can do division,40.2
+2022,Assam,Std VIII,Arithmetic,Can do division,21.7
+2022,Bihar,Std VIII,Arithmetic,Can do division,58.0
+2022,Chhattisgarh,Std VIII,Arithmetic,Can do division,38.6
+2022,Gujarat,Std VIII,Arithmetic,Can do division,31.3
+2022,Haryana,Std VIII,Arithmetic,Can do division,49.5
+2022,Himachal Pradesh,Std VIII,Arithmetic,Can do division,48.2
+2022,Jammu and Kashmir,Std VIII,Arithmetic,Can do division,26.3
+2022,Jharkhand,Std VIII,Arithmetic,Can do division,43.2
+2022,Karnataka,Std VIII,Arithmetic,Can do division,33.4
+2022,Kerala,Std VIII,Arithmetic,Can do division,39.9
+2022,Madhya Pradesh,Std VIII,Arithmetic,Can do division,39.0
+2022,Maharashtra,Std VIII,Arithmetic,Can do division,38.1
+2022,Manipur,Std VIII,Arithmetic,Can do division,53.7
+2022,Meghalaya,Std VIII,Arithmetic,Can do division,18.7
+2022,Mizoram,Std VIII,Arithmetic,Can do division,41.3
+2022,Nagaland,Std VIII,Arithmetic,Can do division,37.3
+2022,Odisha,Std VIII,Arithmetic,Can do division,42.5
+2022,Punjab,Std VIII,Arithmetic,Can do division,44.5
+2022,Rajasthan,Std VIII,Arithmetic,Can do division,29.1
+2022,Sikkim,Std VIII,Arithmetic,Can do division,43.2
+2022,Tamil Nadu,Std VIII,Arithmetic,Can do division,43.5
+2022,Telangana,Std VIII,Arithmetic,Can do division,40.2
+2022,Tripura,Std VIII,Arithmetic,Can do division,43.2
+2022,Uttar Pradesh,Std VIII,Arithmetic,Can do division,41.8
+2022,Uttarakhand,Std VIII,Arithmetic,Can do division,40.0
+2022,West Bengal,Std VIII,Arithmetic,Can do division,32.0
+2024,Andhra Pradesh,Std III,Reading,Can read Std II level text,14.7
+2024,Arunachal Pradesh,Std III,Reading,Can read Std II level text,7.2
+2024,Assam,Std III,Reading,Can read Std II level text,13.2
+2024,Bihar,Std III,Reading,Can read Std II level text,20.1
+2024,Chhattisgarh,Std III,Reading,Can read Std II level text,24.5
+2024,Gujarat,Std III,Reading,Can read Std II level text,24.7
+2024,Haryana,Std III,Reading,Can read Std II level text,32.1
+2024,Himachal Pradesh,Std III,Reading,Can read Std II level text,49.7
+2024,Jammu and Kashmir,Std III,Reading,Can read Std II level text,6.7
+2024,Jharkhand,Std III,Reading,Can read Std II level text,14.1
+2024,Karnataka,Std III,Reading,Can read Std II level text,15.4
+2024,Kerala,Std III,Reading,Can read Std II level text,44.4
+2024,Madhya Pradesh,Std III,Reading,Can read Std II level text,14.8
+2024,Maharashtra,Std III,Reading,Can read Std II level text,37.0
+2024,Meghalaya,Std III,Reading,Can read Std II level text,15.6
+2024,Mizoram,Std III,Reading,Can read Std II level text,25.0
+2024,Nagaland,Std III,Reading,Can read Std II level text,7.1
+2024,Odisha,Std III,Reading,Can read Std II level text,37.7
+2024,Punjab,Std III,Reading,Can read Std II level text,32.6
+2024,Rajasthan,Std III,Reading,Can read Std II level text,12.1
+2024,Sikkim,Std III,Reading,Can read Std II level text,24.7
+2024,Tamil Nadu,Std III,Reading,Can read Std II level text,13.2
+2024,Telangana,Std III,Reading,Can read Std II level text,6.8
+2024,Tripura,Std III,Reading,Can read Std II level text,19.5
+2024,Uttar Pradesh,Std III,Reading,Can read Std II level text,27.9
+2024,Uttarakhand,Std III,Reading,Can read Std II level text,35.6
+2024,West Bengal,Std III,Reading,Can read Std II level text,34.0
+2024,Andhra Pradesh,Std III,Arithmetic,Can do at least subtraction,40.9
+2024,Arunachal Pradesh,Std III,Arithmetic,Can do at least subtraction,30.2
+2024,Assam,Std III,Arithmetic,Can do at least subtraction,22.3
+2024,Bihar,Std III,Arithmetic,Can do at least subtraction,28.2
+2024,Chhattisgarh,Std III,Arithmetic,Can do at least subtraction,21.9
+2024,Gujarat,Std III,Arithmetic,Can do at least subtraction,16.5
+2024,Haryana,Std III,Arithmetic,Can do at least subtraction,33.1
+2024,Himachal Pradesh,Std III,Arithmetic,Can do at least subtraction,49.5
+2024,Jammu and Kashmir,Std III,Arithmetic,Can do at least subtraction,22.7
+2024,Jharkhand,Std III,Arithmetic,Can do at least subtraction,24.6
+2024,Karnataka,Std III,Arithmetic,Can do at least subtraction,23.9
+2024,Kerala,Std III,Arithmetic,Can do at least subtraction,26.9
+2024,Madhya Pradesh,Std III,Arithmetic,Can do at least subtraction,13.0
+2024,Maharashtra,Std III,Arithmetic,Can do at least subtraction,31.6
+2024,Meghalaya,Std III,Arithmetic,Can do at least subtraction,18.9
+2024,Mizoram,Std III,Arithmetic,Can do at least subtraction,55.3
+2024,Nagaland,Std III,Arithmetic,Can do at least subtraction,31.4
+2024,Odisha,Std III,Arithmetic,Can do at least subtraction,34.6
+2024,Punjab,Std III,Arithmetic,Can do at least subtraction,45.8
+2024,Rajasthan,Std III,Arithmetic,Can do at least subtraction,10.4
+2024,Sikkim,Std III,Arithmetic,Can do at least subtraction,35.1
+2024,Tamil Nadu,Std III,Arithmetic,Can do at least subtraction,27.6
+2024,Telangana,Std III,Arithmetic,Can do at least subtraction,29.1
+2024,Tripura,Std III,Arithmetic,Can do at least subtraction,28.0
+2024,Uttar Pradesh,Std III,Arithmetic,Can do at least subtraction,31.6
+2024,Uttarakhand,Std III,Arithmetic,Can do at least subtraction,26.7
+2024,West Bengal,Std III,Arithmetic,Can do at least subtraction,37.5
+2024,Andhra Pradesh,Std V,Reading,Can read Std II level text,37.5
+2024,Arunachal Pradesh,Std V,Reading,Can read Std II level text,27.5
+2024,Assam,Std V,Reading,Can read Std II level text,32.8
+2024,Bihar,Std V,Reading,Can read Std II level text,41.2
+2024,Chhattisgarh,Std V,Reading,Can read Std II level text,52.3
+2024,Gujarat,Std V,Reading,Can read Std II level text,44.6
+2024,Haryana,Std V,Reading,Can read Std II level text,53.9
+2024,Himachal Pradesh,Std V,Reading,Can read Std II level text,70.1
+2024,Jammu and Kashmir,Std V,Reading,Can read Std II level text,21.8
+2024,Jharkhand,Std V,Reading,Can read Std II level text,40.3
+2024,Karnataka,Std V,Reading,Can read Std II level text,32.8
+2024,Kerala,Std V,Reading,Can read Std II level text,58.2
+2024,Madhya Pradesh,Std V,Reading,Can read Std II level text,37.5
+2024,Maharashtra,Std V,Reading,Can read Std II level text,57.9
+2024,Meghalaya,Std V,Reading,Can read Std II level text,36.6
+2024,Mizoram,Std V,Reading,Can read Std II level text,65.9
+2024,Nagaland,Std V,Reading,Can read Std II level text,27.1
+2024,Odisha,Std V,Reading,Can read Std II level text,57.2
+2024,Punjab,Std V,Reading,Can read Std II level text,60.6
+2024,Rajasthan,Std V,Reading,Can read Std II level text,37.7
+2024,Sikkim,Std V,Reading,Can read Std II level text,52.4
+2024,Tamil Nadu,Std V,Reading,Can read Std II level text,37.0
+2024,Telangana,Std V,Reading,Can read Std II level text,29.3
+2024,Tripura,Std V,Reading,Can read Std II level text,34.7
+2024,Uttar Pradesh,Std V,Reading,Can read Std II level text,50.5
+2024,Uttarakhand,Std V,Reading,Can read Std II level text,60.3
+2024,West Bengal,Std V,Reading,Can read Std II level text,53.9
+2024,Andhra Pradesh,Std V,Arithmetic,Can do division,35.1
+2024,Arunachal Pradesh,Std V,Arithmetic,Can do division,22.6
+2024,Assam,Std V,Arithmetic,Can do division,12.0
+2024,Bihar,Std V,Arithmetic,Can do division,32.5
+2024,Chhattisgarh,Std V,Arithmetic,Can do division,22.9
+2024,Gujarat,Std V,Arithmetic,Can do division,13.1
+2024,Haryana,Std V,Arithmetic,Can do division,29.4
+2024,Himachal Pradesh,Std V,Arithmetic,Can do division,40.7
+2024,Jammu and Kashmir,Std V,Arithmetic,Can do division,16.3
+2024,Jharkhand,Std V,Arithmetic,Can do division,25.5
+2024,Karnataka,Std V,Arithmetic,Can do division,19.3
+2024,Kerala,Std V,Arithmetic,Can do division,12.4
+2024,Madhya Pradesh,Std V,Arithmetic,Can do division,16.9
+2024,Maharashtra,Std V,Arithmetic,Can do division,26.1
+2024,Meghalaya,Std V,Arithmetic,Can do division,15.2
+2024,Mizoram,Std V,Arithmetic,Can do division,40.3
+2024,Nagaland,Std V,Arithmetic,Can do division,12.7
+2024,Odisha,Std V,Arithmetic,Can do division,29.7
+2024,Punjab,Std V,Arithmetic,Can do division,50.0
+2024,Rajasthan,Std V,Arithmetic,Can do division,12.3
+2024,Sikkim,Std V,Arithmetic,Can do division,17.9
+2024,Tamil Nadu,Std V,Arithmetic,Can do division,20.2
+2024,Telangana,Std V,Arithmetic,Can do division,23.9
+2024,Tripura,Std V,Arithmetic,Can do division,17.6
+2024,Uttar Pradesh,Std V,Arithmetic,Can do division,31.8
+2024,Uttarakhand,Std V,Arithmetic,Can do division,35.4
+2024,West Bengal,Std V,Arithmetic,Can do division,34.3
+2024,Andhra Pradesh,Std VIII,Reading,Can read Std II level text,53.0
+2024,Arunachal Pradesh,Std VIII,Reading,Can read Std II level text,72.5
+2024,Assam,Std VIII,Reading,Can read Std II level text,61.0
+2024,Bihar,Std VIII,Reading,Can read Std II level text,71.7
+2024,Chhattisgarh,Std VIII,Reading,Can read Std II level text,74.3
+2024,Gujarat,Std VIII,Reading,Can read Std II level text,74.7
+2024,Haryana,Std VIII,Reading,Can read Std II level text,76.6
+2024,Himachal Pradesh,Std VIII,Reading,Can read Std II level text,87.7
+2024,Jammu and Kashmir,Std VIII,Reading,Can read Std II level text,47.2
+2024,Jharkhand,Std VIII,Reading,Can read Std II level text,66.5
+2024,Karnataka,Std VIII,Reading,Can read Std II level text,60.3
+2024,Kerala,Std VIII,Reading,Can read Std II level text,82.0
+2024,Madhya Pradesh,Std VIII,Reading,Can read Std II level text,62.5
+2024,Maharashtra,Std VIII,Reading,Can read Std II level text,70.9
+2024,Meghalaya,Std VIII,Reading,Can read Std II level text,68.5
+2024,Mizoram,Std VIII,Reading,Can read Std II level text,90.2
+2024,Nagaland,Std VIII,Reading,Can read Std II level text,71.4
+2024,Odisha,Std VIII,Reading,Can read Std II level text,76.0
+2024,Punjab,Std VIII,Reading,Can read Std II level text,79.1
+2024,Rajasthan,Std VIII,Reading,Can read Std II level text,63.8
+2024,Sikkim,Std VIII,Reading,Can read Std II level text,74.6
+2024,Tamil Nadu,Std VIII,Reading,Can read Std II level text,62.2
+2024,Telangana,Std VIII,Reading,Can read Std II level text,50.8
+2024,Tripura,Std VIII,Reading,Can read Std II level text,66.6
+2024,Uttar Pradesh,Std VIII,Reading,Can read Std II level text,67.3
+2024,Uttarakhand,Std VIII,Reading,Can read Std II level text,80.9
+2024,West Bengal,Std VIII,Reading,Can read Std II level text,71.3
+2024,Andhra Pradesh,Std VIII,Arithmetic,Can do division,45.2
+2024,Arunachal Pradesh,Std VIII,Arithmetic,Can do division,42.8
+2024,Assam,Std VIII,Arithmetic,Can do division,24.2
+2024,Bihar,Std VIII,Arithmetic,Can do division,62.0
+2024,Chhattisgarh,Std VIII,Arithmetic,Can do division,33.5
+2024,Gujarat,Std VIII,Arithmetic,Can do division,28.3
+2024,Haryana,Std VIII,Arithmetic,Can do division,43.1
+2024,Himachal Pradesh,Std VIII,Arithmetic,Can do division,45.9
+2024,Jammu and Kashmir,Std VIII,Arithmetic,Can do division,28.0
+2024,Jharkhand,Std VIII,Arithmetic,Can do division,47.2
+2024,Karnataka,Std VIII,Arithmetic,Can do division,35.7
+2024,Kerala,Std VIII,Arithmetic,Can do division,31.0
+2024,Madhya Pradesh,Std VIII,Arithmetic,Can do division,34.9
+2024,Maharashtra,Std VIII,Arithmetic,Can do division,34.5
+2024,Meghalaya,Std VIII,Arithmetic,Can do division,12.1
+2024,Mizoram,Std VIII,Arithmetic,Can do division,59.2
+2024,Nagaland,Std VIII,Arithmetic,Can do division,29.3
+2024,Odisha,Std VIII,Arithmetic,Can do division,47.1
+2024,Punjab,Std VIII,Arithmetic,Can do division,62.5
+2024,Rajasthan,Std VIII,Arithmetic,Can do division,25.5
+2024,Sikkim,Std VIII,Arithmetic,Can do division,27.8
+2024,Tamil Nadu,Std VIII,Arithmetic,Can do division,37.8
+2024,Telangana,Std VIII,Arithmetic,Can do division,38.5
+2024,Tripura,Std VIII,Arithmetic,Can do division,37.5
+2024,Uttar Pradesh,Std VIII,Arithmetic,Can do division,45.6
+2024,Uttarakhand,Std VIII,Arithmetic,Can do division,45.2
+2024,West Bengal,Std VIII,Arithmetic,Can do division,33.5

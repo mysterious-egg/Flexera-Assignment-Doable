@@ -1,0 +1,1124 @@
+{
+  "questions": [
+    {
+      "id": "reading_g2_01",
+      "subject": "reading",
+      "gradeLevel": 2,
+      "difficulty": 1,
+      "question": "Which word means the opposite of 'hot'?",
+      "options": [
+        "Warm",
+        "Cold",
+        "Sunny",
+        "Fire"
+      ],
+      "correctAnswer": "Cold"
+    },
+    {
+      "id": "reading_g2_02",
+      "subject": "reading",
+      "gradeLevel": 2,
+      "difficulty": 1,
+      "question": "Choose the word that completes the sentence: The cat ___ on the mat.",
+      "options": [
+        "sit",
+        "sits",
+        "sitting",
+        "satting"
+      ],
+      "correctAnswer": "sits"
+    },
+    {
+      "id": "reading_g2_03",
+      "subject": "reading",
+      "gradeLevel": 2,
+      "difficulty": 1,
+      "question": "Which word is a color?",
+      "options": [
+        "Blue",
+        "Run",
+        "Dog",
+        "Jump"
+      ],
+      "correctAnswer": "Blue"
+    },
+    {
+      "id": "reading_g2_04",
+      "subject": "reading",
+      "gradeLevel": 2,
+      "difficulty": 1,
+      "question": "Read the sentence: 'Ravi has a red ball.' What does Ravi have?",
+      "options": [
+        "A red ball",
+        "A blue car",
+        "A cat",
+        "A book"
+      ],
+      "correctAnswer": "A red ball"
+    },
+    {
+      "id": "reading_g2_05",
+      "subject": "reading",
+      "gradeLevel": 2,
+      "difficulty": 1,
+      "question": "Which word rhymes with 'cat'?",
+      "options": [
+        "Hat",
+        "Dog",
+        "Sun",
+        "Pen"
+      ],
+      "correctAnswer": "Hat"
+    },
+    {
+      "id": "reading_g2_06",
+      "subject": "reading",
+      "gradeLevel": 2,
+      "difficulty": 1,
+      "question": "Which sentence is correct?",
+      "options": [
+        "i like mangoes.",
+        "I like mangoes.",
+        "i Like mangoes.",
+        "I like Mangoes."
+      ],
+      "correctAnswer": "I like mangoes."
+    },
+    {
+      "id": "reading_g3_01",
+      "subject": "reading",
+      "gradeLevel": 3,
+      "difficulty": 2,
+      "question": "What is the meaning of 'happy'?",
+      "options": [
+        "Sad",
+        "Angry",
+        "Glad",
+        "Tired"
+      ],
+      "correctAnswer": "Glad"
+    },
+    {
+      "id": "reading_g3_02",
+      "subject": "reading",
+      "gradeLevel": 3,
+      "difficulty": 2,
+      "question": "Read: 'Maya went to the market to buy apples.' Why did Maya go to the market?",
+      "options": [
+        "To play",
+        "To buy apples",
+        "To sleep",
+        "To meet her teacher"
+      ],
+      "correctAnswer": "To buy apples"
+    },
+    {
+      "id": "reading_g3_03",
+      "subject": "reading",
+      "gradeLevel": 3,
+      "difficulty": 2,
+      "question": "Which word is a synonym for 'big'?",
+      "options": [
+        "Tiny",
+        "Large",
+        "Short",
+        "Slow"
+      ],
+      "correctAnswer": "Large"
+    },
+    {
+      "id": "reading_g3_04",
+      "subject": "reading",
+      "gradeLevel": 3,
+      "difficulty": 2,
+      "question": "Read: 'The rain stopped, so the children went outside.' What happened after the rain stopped?",
+      "options": [
+        "The children slept",
+        "The children went outside",
+        "It became night",
+        "The children went to school"
+      ],
+      "correctAnswer": "The children went outside"
+    },
+    {
+      "id": "reading_g3_05",
+      "subject": "reading",
+      "gradeLevel": 3,
+      "difficulty": 2,
+      "question": "Which word best completes the sentence: Birds ___ in the sky.",
+      "options": [
+        "swim",
+        "fly",
+        "crawl",
+        "drive"
+      ],
+      "correctAnswer": "fly"
+    },
+    {
+      "id": "reading_g3_06",
+      "subject": "reading",
+      "gradeLevel": 3,
+      "difficulty": 2,
+      "question": "What is the main idea of this sentence? 'Eating fruits and vegetables helps keep our bodies healthy.'",
+      "options": [
+        "Fruits are expensive",
+        "Healthy food helps our bodies",
+        "Vegetables are green",
+        "People should only eat fruit"
+      ],
+      "correctAnswer": "Healthy food helps our bodies"
+    },
+    {
+      "id": "reading_g4_01",
+      "subject": "reading",
+      "gradeLevel": 4,
+      "difficulty": 3,
+      "question": "Read: 'Arjun studied every evening for the test. On Friday, he scored the highest marks in his class.' Why did Arjun likely score well?",
+      "options": [
+        "He was lucky",
+        "He studied regularly",
+        "The test was cancelled",
+        "His friend gave him answers"
+      ],
+      "correctAnswer": "He studied regularly"
+    },
+    {
+      "id": "reading_g4_02",
+      "subject": "reading",
+      "gradeLevel": 4,
+      "difficulty": 3,
+      "question": "What does 'enormous' mean?",
+      "options": [
+        "Very small",
+        "Very large",
+        "Very fast",
+        "Very old"
+      ],
+      "correctAnswer": "Very large"
+    },
+    {
+      "id": "reading_g4_03",
+      "subject": "reading",
+      "gradeLevel": 4,
+      "difficulty": 3,
+      "question": "Read: 'The puppy wagged its tail when Sara came home.' How was the puppy probably feeling?",
+      "options": [
+        "Happy",
+        "Angry",
+        "Sleepy",
+        "Scared"
+      ],
+      "correctAnswer": "Happy"
+    },
+    {
+      "id": "reading_g4_04",
+      "subject": "reading",
+      "gradeLevel": 4,
+      "difficulty": 3,
+      "question": "Which word is closest in meaning to 'begin'?",
+      "options": [
+        "Stop",
+        "Start",
+        "Finish",
+        "Rest"
+      ],
+      "correctAnswer": "Start"
+    },
+    {
+      "id": "reading_g4_05",
+      "subject": "reading",
+      "gradeLevel": 4,
+      "difficulty": 3,
+      "question": "Read: 'The library was quiet because everyone was reading.' What is the cause of the library being quiet?",
+      "options": [
+        "Everyone was sleeping",
+        "Everyone was reading",
+        "The library was closed",
+        "There were no books"
+      ],
+      "correctAnswer": "Everyone was reading"
+    },
+    {
+      "id": "reading_g4_06",
+      "subject": "reading",
+      "gradeLevel": 4,
+      "difficulty": 3,
+      "question": "Which sentence best describes a summary?",
+      "options": [
+        "Every detail of a story",
+        "The main points of a text",
+        "Only the first sentence",
+        "A list of difficult words"
+      ],
+      "correctAnswer": "The main points of a text"
+    },
+    {
+      "id": "reading_g5_01",
+      "subject": "reading",
+      "gradeLevel": 5,
+      "difficulty": 4,
+      "question": "Read: 'Although the road was long and difficult, the team continued walking until they reached the village.' What does 'although' suggest?",
+      "options": [
+        "A contrast",
+        "A question",
+        "A location",
+        "A time"
+      ],
+      "correctAnswer": "A contrast"
+    },
+    {
+      "id": "reading_g5_02",
+      "subject": "reading",
+      "gradeLevel": 5,
+      "difficulty": 4,
+      "question": "What can you infer if a character carries an umbrella before leaving home?",
+      "options": [
+        "It may rain",
+        "It is very hot",
+        "The character is swimming",
+        "The character is cooking"
+      ],
+      "correctAnswer": "It may rain"
+    },
+    {
+      "id": "reading_g5_03",
+      "subject": "reading",
+      "gradeLevel": 5,
+      "difficulty": 4,
+      "question": "Which sentence contains an opinion?",
+      "options": [
+        "The sun rises in the east",
+        "Water freezes at 0°C",
+        "Mangoes are the best fruit",
+        "Earth has one moon"
+      ],
+      "correctAnswer": "Mangoes are the best fruit"
+    },
+    {
+      "id": "reading_g5_04",
+      "subject": "reading",
+      "gradeLevel": 5,
+      "difficulty": 4,
+      "question": "Read: 'The farmer planted seeds in June. By October, the plants had grown tall and produced vegetables.' What is the main idea?",
+      "options": [
+        "The farmer dislikes vegetables",
+        "Plants grow over time from seeds",
+        "October comes before June",
+        "Seeds cannot grow"
+      ],
+      "correctAnswer": "Plants grow over time from seeds"
+    },
+    {
+      "id": "reading_g5_05",
+      "subject": "reading",
+      "gradeLevel": 5,
+      "difficulty": 4,
+      "question": "Which word best replaces 'quickly' in this sentence: 'The rabbit quickly ran away'?",
+      "options": [
+        "Slowly",
+        "Rapidly",
+        "Quietly",
+        "Sadly"
+      ],
+      "correctAnswer": "Rapidly"
+    },
+    {
+      "id": "reading_g5_06",
+      "subject": "reading",
+      "gradeLevel": 5,
+      "difficulty": 4,
+      "question": "Why might an author include facts and examples in an article?",
+      "options": [
+        "To confuse readers",
+        "To support the main idea",
+        "To make the article shorter",
+        "To hide information"
+      ],
+      "correctAnswer": "To support the main idea"
+    },
+    {
+      "id": "reading_g6_01",
+      "subject": "reading",
+      "gradeLevel": 6,
+      "difficulty": 5,
+      "question": "Read: 'Meera hesitated before speaking because she was unsure whether her idea would be accepted.' Why did Meera hesitate?",
+      "options": [
+        "She was tired",
+        "She was unsure about others accepting her idea",
+        "She forgot her idea",
+        "She wanted to leave"
+      ],
+      "correctAnswer": "She was unsure about others accepting her idea"
+    },
+    {
+      "id": "reading_g6_02",
+      "subject": "reading",
+      "gradeLevel": 6,
+      "difficulty": 5,
+      "question": "What does the phrase 'a drop in the ocean' most likely mean?",
+      "options": [
+        "A very large amount",
+        "A very small part of something much larger",
+        "A dangerous journey",
+        "A type of weather"
+      ],
+      "correctAnswer": "A very small part of something much larger"
+    },
+    {
+      "id": "reading_g6_03",
+      "subject": "reading",
+      "gradeLevel": 6,
+      "difficulty": 5,
+      "question": "Which statement is best supported by evidence?",
+      "options": [
+        "The book is definitely the greatest ever written",
+        "The experiment showed that plants grew faster with sunlight",
+        "Everyone loves science",
+        "Summer is always the best season"
+      ],
+      "correctAnswer": "The experiment showed that plants grew faster with sunlight"
+    },
+    {
+      "id": "reading_g6_04",
+      "subject": "reading",
+      "gradeLevel": 6,
+      "difficulty": 5,
+      "question": "If a character says, 'I am fine,' while crying, what can you infer?",
+      "options": [
+        "The character is probably upset",
+        "The character is sleeping",
+        "The character is hungry",
+        "The character is celebrating"
+      ],
+      "correctAnswer": "The character is probably upset"
+    },
+    {
+      "id": "reading_g6_05",
+      "subject": "reading",
+      "gradeLevel": 6,
+      "difficulty": 5,
+      "question": "What is the purpose of a conclusion in an informational text?",
+      "options": [
+        "To introduce unrelated ideas",
+        "To summarize or close the main discussion",
+        "To list random words",
+        "To repeat only the title"
+      ],
+      "correctAnswer": "To summarize or close the main discussion"
+    },
+    {
+      "id": "reading_g6_06",
+      "subject": "reading",
+      "gradeLevel": 6,
+      "difficulty": 5,
+      "question": "Which word has the most positive connotation?",
+      "options": [
+        "Stubborn",
+        "Persistent",
+        "Lazy",
+        "Careless"
+      ],
+      "correctAnswer": "Persistent"
+    },
+    {
+      "id": "reading_g7_01",
+      "subject": "reading",
+      "gradeLevel": 7,
+      "difficulty": 6,
+      "question": "What is the author's purpose when presenting facts and statistics about pollution?",
+      "options": [
+        "To entertain with fiction",
+        "To inform or persuade using evidence",
+        "To describe a character",
+        "To write poetry"
+      ],
+      "correctAnswer": "To inform or persuade using evidence"
+    },
+    {
+      "id": "reading_g7_02",
+      "subject": "reading",
+      "gradeLevel": 7,
+      "difficulty": 6,
+      "question": "Which is the strongest evidence for the claim 'Regular exercise improves health'?",
+      "options": [
+        "My friend likes running",
+        "A study found that regular exercise reduces the risk of several diseases",
+        "Exercise can be difficult",
+        "Some people own bicycles"
+      ],
+      "correctAnswer": "A study found that regular exercise reduces the risk of several diseases"
+    },
+    {
+      "id": "reading_g7_03",
+      "subject": "reading",
+      "gradeLevel": 7,
+      "difficulty": 6,
+      "question": "If an author's tone is sarcastic, what is likely true?",
+      "options": [
+        "The author says exactly what they mean literally",
+        "The author may use words to express the opposite of their literal meaning",
+        "The author is always happy",
+        "The text has no opinion"
+      ],
+      "correctAnswer": "The author may use words to express the opposite of their literal meaning"
+    },
+    {
+      "id": "reading_g7_04",
+      "subject": "reading",
+      "gradeLevel": 7,
+      "difficulty": 6,
+      "question": "Which statement is an inference rather than a directly stated fact?",
+      "options": [
+        "The passage says the train arrived at 8 AM",
+        "The passage says Ravi wore a coat",
+        "Ravi was probably cold because he wore a coat",
+        "The passage has three paragraphs"
+      ],
+      "correctAnswer": "Ravi was probably cold because he wore a coat"
+    },
+    {
+      "id": "reading_g7_05",
+      "subject": "reading",
+      "gradeLevel": 7,
+      "difficulty": 6,
+      "question": "Why is identifying an author's bias important?",
+      "options": [
+        "It helps readers evaluate the information critically",
+        "It makes every source false",
+        "It removes the need for evidence",
+        "It makes reading faster"
+      ],
+      "correctAnswer": "It helps readers evaluate the information critically"
+    },
+    {
+      "id": "reading_g8_01",
+      "subject": "reading",
+      "gradeLevel": 8,
+      "difficulty": 7,
+      "question": "Which argument is the strongest?",
+      "options": [
+        "School should start later because I do not like waking up",
+        "School should start later because research suggests adequate sleep improves adolescent learning and health",
+        "School should start later because mornings are boring",
+        "School should start later because some students say so"
+      ],
+      "correctAnswer": "School should start later because research suggests adequate sleep improves adolescent learning and health"
+    },
+    {
+      "id": "reading_g8_02",
+      "subject": "reading",
+      "gradeLevel": 8,
+      "difficulty": 7,
+      "question": "What is a counterargument?",
+      "options": [
+        "Evidence supporting your claim",
+        "An argument that opposes your claim",
+        "The title of an essay",
+        "A repeated sentence"
+      ],
+      "correctAnswer": "An argument that opposes your claim"
+    },
+    {
+      "id": "reading_g8_03",
+      "subject": "reading",
+      "gradeLevel": 8,
+      "difficulty": 7,
+      "question": "Which source is most likely to be reliable for a scientific claim?",
+      "options": [
+        "An anonymous social media post",
+        "A peer-reviewed scientific study",
+        "A random comment",
+        "An advertisement"
+      ],
+      "correctAnswer": "A peer-reviewed scientific study"
+    },
+    {
+      "id": "reading_g8_04",
+      "subject": "reading",
+      "gradeLevel": 8,
+      "difficulty": 7,
+      "question": "What is the purpose of citing evidence in an argumentative essay?",
+      "options": [
+        "To make the essay longer",
+        "To support claims with credible information",
+        "To avoid having a conclusion",
+        "To repeat the introduction"
+      ],
+      "correctAnswer": "To support claims with credible information"
+    },
+    {
+      "id": "reading_g8_05",
+      "subject": "reading",
+      "gradeLevel": 8,
+      "difficulty": 7,
+      "question": "A writer presents only evidence supporting one side of an issue and ignores opposing evidence. What should a critical reader recognize?",
+      "options": [
+        "The argument may be biased or incomplete",
+        "The argument is automatically correct",
+        "Evidence is unnecessary",
+        "The topic has no opposing views"
+      ],
+      "correctAnswer": "The argument may be biased or incomplete"
+    },
+    {
+      "id": "math_g2_01",
+      "subject": "arithmetic",
+      "gradeLevel": 2,
+      "difficulty": 1,
+      "question": "What is 7 + 5?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "correctAnswer": "12"
+    },
+    {
+      "id": "math_g2_02",
+      "subject": "arithmetic",
+      "gradeLevel": 2,
+      "difficulty": 1,
+      "question": "What is 15 - 6?",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "correctAnswer": "9"
+    },
+    {
+      "id": "math_g2_03",
+      "subject": "arithmetic",
+      "gradeLevel": 2,
+      "difficulty": 1,
+      "question": "Which number is greater?",
+      "options": [
+        "18",
+        "12",
+        "They are equal",
+        "Cannot say"
+      ],
+      "correctAnswer": "18"
+    },
+    {
+      "id": "math_g2_04",
+      "subject": "arithmetic",
+      "gradeLevel": 2,
+      "difficulty": 1,
+      "question": "Riya has 8 apples and gets 4 more. How many apples does she have now?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "correctAnswer": "12"
+    },
+    {
+      "id": "math_g2_05",
+      "subject": "arithmetic",
+      "gradeLevel": 2,
+      "difficulty": 1,
+      "question": "What number comes next: 2, 4, 6, 8, __?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "correctAnswer": "10"
+    },
+    {
+      "id": "math_g2_06",
+      "subject": "arithmetic",
+      "gradeLevel": 2,
+      "difficulty": 1,
+      "question": "What is 30 + 20?",
+      "options": [
+        "40",
+        "50",
+        "60",
+        "70"
+      ],
+      "correctAnswer": "50"
+    },
+    {
+      "id": "math_g3_01",
+      "subject": "arithmetic",
+      "gradeLevel": 3,
+      "difficulty": 2,
+      "question": "What is 4 × 3?",
+      "options": [
+        "7",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctAnswer": "12"
+    },
+    {
+      "id": "math_g3_02",
+      "subject": "arithmetic",
+      "gradeLevel": 3,
+      "difficulty": 2,
+      "question": "What is 20 ÷ 4?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "correctAnswer": "5"
+    },
+    {
+      "id": "math_g3_03",
+      "subject": "arithmetic",
+      "gradeLevel": 3,
+      "difficulty": 2,
+      "question": "What is 7 × 5?",
+      "options": [
+        "30",
+        "35",
+        "40",
+        "42"
+      ],
+      "correctAnswer": "35"
+    },
+    {
+      "id": "math_g3_04",
+      "subject": "arithmetic",
+      "gradeLevel": 3,
+      "difficulty": 2,
+      "question": "A box has 6 rows of 2 pencils. How many pencils are there?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "correctAnswer": "12"
+    },
+    {
+      "id": "math_g3_05",
+      "subject": "arithmetic",
+      "gradeLevel": 3,
+      "difficulty": 2,
+      "question": "What is 36 ÷ 6?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correctAnswer": "6"
+    },
+    {
+      "id": "math_g3_06",
+      "subject": "arithmetic",
+      "gradeLevel": 3,
+      "difficulty": 2,
+      "question": "What is 125 + 34?",
+      "options": [
+        "149",
+        "159",
+        "169",
+        "179"
+      ],
+      "correctAnswer": "159"
+    },
+    {
+      "id": "math_g4_01",
+      "subject": "arithmetic",
+      "gradeLevel": 4,
+      "difficulty": 3,
+      "question": "What is 24 × 3?",
+      "options": [
+        "62",
+        "72",
+        "82",
+        "92"
+      ],
+      "correctAnswer": "72"
+    },
+    {
+      "id": "math_g4_02",
+      "subject": "arithmetic",
+      "gradeLevel": 4,
+      "difficulty": 3,
+      "question": "What is 84 ÷ 7?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "correctAnswer": "12"
+    },
+    {
+      "id": "math_g4_03",
+      "subject": "arithmetic",
+      "gradeLevel": 4,
+      "difficulty": 3,
+      "question": "Which fraction represents half?",
+      "options": [
+        "1/4",
+        "1/2",
+        "2/3",
+        "3/4"
+      ],
+      "correctAnswer": "1/2"
+    },
+    {
+      "id": "math_g4_04",
+      "subject": "arithmetic",
+      "gradeLevel": 4,
+      "difficulty": 3,
+      "question": "A shopkeeper has 96 oranges and puts them equally into 8 boxes. How many oranges are in each box?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "correctAnswer": "12"
+    },
+    {
+      "id": "math_g4_05",
+      "subject": "arithmetic",
+      "gradeLevel": 4,
+      "difficulty": 3,
+      "question": "What is 125 - 47?",
+      "options": [
+        "68",
+        "78",
+        "88",
+        "98"
+      ],
+      "correctAnswer": "78"
+    },
+    {
+      "id": "math_g4_06",
+      "subject": "arithmetic",
+      "gradeLevel": 4,
+      "difficulty": 3,
+      "question": "What is 15 × 4?",
+      "options": [
+        "45",
+        "50",
+        "55",
+        "60"
+      ],
+      "correctAnswer": "60"
+    },
+    {
+      "id": "math_g5_01",
+      "subject": "arithmetic",
+      "gradeLevel": 5,
+      "difficulty": 4,
+      "question": "What is 3/4 + 1/4?",
+      "options": [
+        "1/2",
+        "3/4",
+        "1",
+        "5/4"
+      ],
+      "correctAnswer": "1"
+    },
+    {
+      "id": "math_g5_02",
+      "subject": "arithmetic",
+      "gradeLevel": 5,
+      "difficulty": 4,
+      "question": "What is 2.5 + 1.75?",
+      "options": [
+        "3.25",
+        "4.25",
+        "4.5",
+        "5.25"
+      ],
+      "correctAnswer": "4.25"
+    },
+    {
+      "id": "math_g5_03",
+      "subject": "arithmetic",
+      "gradeLevel": 5,
+      "difficulty": 4,
+      "question": "What is 15% of 200?",
+      "options": [
+        "20",
+        "25",
+        "30",
+        "35"
+      ],
+      "correctAnswer": "30"
+    },
+    {
+      "id": "math_g5_04",
+      "subject": "arithmetic",
+      "gradeLevel": 5,
+      "difficulty": 4,
+      "question": "A notebook costs ₹25. What is the cost of 4 notebooks?",
+      "options": [
+        "₹75",
+        "₹90",
+        "₹100",
+        "₹125"
+      ],
+      "correctAnswer": "₹100"
+    },
+    {
+      "id": "math_g5_05",
+      "subject": "arithmetic",
+      "gradeLevel": 5,
+      "difficulty": 4,
+      "question": "What is 2/3 of 18?",
+      "options": [
+        "6",
+        "9",
+        "12",
+        "15"
+      ],
+      "correctAnswer": "12"
+    },
+    {
+      "id": "math_g5_06",
+      "subject": "arithmetic",
+      "gradeLevel": 5,
+      "difficulty": 4,
+      "question": "Solve: 48 ÷ 6 + 7",
+      "options": [
+        "8",
+        "14",
+        "15",
+        "21"
+      ],
+      "correctAnswer": "15"
+    },
+    {
+      "id": "math_g6_01",
+      "subject": "arithmetic",
+      "gradeLevel": 6,
+      "difficulty": 5,
+      "question": "What is the ratio of 10 red balls to 5 blue balls in simplest form?",
+      "options": [
+        "1:2",
+        "2:1",
+        "5:1",
+        "10:5"
+      ],
+      "correctAnswer": "2:1"
+    },
+    {
+      "id": "math_g6_02",
+      "subject": "arithmetic",
+      "gradeLevel": 6,
+      "difficulty": 5,
+      "question": "What is -8 + 13?",
+      "options": [
+        "-21",
+        "-5",
+        "5",
+        "21"
+      ],
+      "correctAnswer": "5"
+    },
+    {
+      "id": "math_g6_03",
+      "subject": "arithmetic",
+      "gradeLevel": 6,
+      "difficulty": 5,
+      "question": "If 5 notebooks cost ₹100, how much does one notebook cost?",
+      "options": [
+        "₹10",
+        "₹15",
+        "₹20",
+        "₹25"
+      ],
+      "correctAnswer": "₹20"
+    },
+    {
+      "id": "math_g6_04",
+      "subject": "arithmetic",
+      "gradeLevel": 6,
+      "difficulty": 5,
+      "question": "What is 25% of 80?",
+      "options": [
+        "15",
+        "20",
+        "25",
+        "30"
+      ],
+      "correctAnswer": "20"
+    },
+    {
+      "id": "math_g6_05",
+      "subject": "arithmetic",
+      "gradeLevel": 6,
+      "difficulty": 5,
+      "question": "A train travels 60 km in 1 hour. How far will it travel in 3.5 hours?",
+      "options": [
+        "180 km",
+        "200 km",
+        "210 km",
+        "240 km"
+      ],
+      "correctAnswer": "210 km"
+    },
+    {
+      "id": "math_g6_06",
+      "subject": "arithmetic",
+      "gradeLevel": 6,
+      "difficulty": 5,
+      "question": "Simplify: 3(4 + 2)",
+      "options": [
+        "10",
+        "14",
+        "18",
+        "24"
+      ],
+      "correctAnswer": "18"
+    },
+    {
+      "id": "math_g7_01",
+      "subject": "arithmetic",
+      "gradeLevel": 7,
+      "difficulty": 6,
+      "question": "Solve for x: x + 7 = 19",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "26"
+      ],
+      "correctAnswer": "12"
+    },
+    {
+      "id": "math_g7_02",
+      "subject": "arithmetic",
+      "gradeLevel": 7,
+      "difficulty": 6,
+      "question": "Solve: 3x = 27",
+      "options": [
+        "6",
+        "8",
+        "9",
+        "12"
+      ],
+      "correctAnswer": "9"
+    },
+    {
+      "id": "math_g7_03",
+      "subject": "arithmetic",
+      "gradeLevel": 7,
+      "difficulty": 6,
+      "question": "A shirt costs ₹800 and is discounted by 25%. What is the sale price?",
+      "options": [
+        "₹500",
+        "₹550",
+        "₹600",
+        "₹650"
+      ],
+      "correctAnswer": "₹600"
+    },
+    {
+      "id": "math_g7_04",
+      "subject": "arithmetic",
+      "gradeLevel": 7,
+      "difficulty": 6,
+      "question": "If 4 pens cost ₹60, what is the cost of 10 pens at the same rate?",
+      "options": [
+        "₹120",
+        "₹150",
+        "₹180",
+        "₹200"
+      ],
+      "correctAnswer": "₹150"
+    },
+    {
+      "id": "math_g7_05",
+      "subject": "arithmetic",
+      "gradeLevel": 7,
+      "difficulty": 6,
+      "question": "What is 2² × 2³?",
+      "options": [
+        "2⁵",
+        "4⁵",
+        "2⁶",
+        "4⁶"
+      ],
+      "correctAnswer": "2⁵"
+    },
+    {
+      "id": "math_g8_01",
+      "subject": "arithmetic",
+      "gradeLevel": 8,
+      "difficulty": 7,
+      "question": "Solve for x: 2x + 5 = 17",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "11"
+      ],
+      "correctAnswer": "6"
+    },
+    {
+      "id": "math_g8_02",
+      "subject": "arithmetic",
+      "gradeLevel": 8,
+      "difficulty": 7,
+      "question": "Solve: 3(x - 2) = 18",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "correctAnswer": "8"
+    },
+    {
+      "id": "math_g8_03",
+      "subject": "arithmetic",
+      "gradeLevel": 8,
+      "difficulty": 7,
+      "question": "A car travels 180 km using 15 litres of fuel. What is its average distance per litre?",
+      "options": [
+        "10 km/L",
+        "12 km/L",
+        "15 km/L",
+        "18 km/L"
+      ],
+      "correctAnswer": "12 km/L"
+    },
+    {
+      "id": "math_g8_04",
+      "subject": "arithmetic",
+      "gradeLevel": 8,
+      "difficulty": 7,
+      "question": "What is the value of 2³ + 3²?",
+      "options": [
+        "11",
+        "15",
+        "17",
+        "25"
+      ],
+      "correctAnswer": "17"
+    },
+    {
+      "id": "math_g8_05",
+      "subject": "arithmetic",
+      "gradeLevel": 8,
+      "difficulty": 7,
+      "question": "The perimeter of a rectangle is 30 cm. If its length is 9 cm, what is its width?",
+      "options": [
+        "5 cm",
+        "6 cm",
+        "7 cm",
+        "12 cm"
+      ],
+      "correctAnswer": "6 cm"
+    }
+  ]
+}

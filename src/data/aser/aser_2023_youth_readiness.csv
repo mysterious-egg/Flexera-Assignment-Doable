@@ -1,0 +1,505 @@
+Year,State,District,Age_Group,Gender,Metric,Percentage
+2023,Andhra Pradesh,Srikakulam,14-16,Male,Can read at least Std II level text,69.4
+2023,Andhra Pradesh,Srikakulam,14-16,Female,Can read at least Std II level text,82.2
+2023,Andhra Pradesh,Srikakulam,14-16,All,Can read at least Std II level text,75.4
+2023,Andhra Pradesh,Srikakulam,17-18,Male,Can read at least Std II level text,67.0
+2023,Andhra Pradesh,Srikakulam,17-18,Female,Can read at least Std II level text,85.6
+2023,Andhra Pradesh,Srikakulam,17-18,All,Can read at least Std II level text,75.8
+2023,Andhra Pradesh,Srikakulam,14-16,Male,Can do at least division,55.1
+2023,Andhra Pradesh,Srikakulam,14-16,Female,Can do at least division,62.7
+2023,Andhra Pradesh,Srikakulam,14-16,All,Can do at least division,58.6
+2023,Andhra Pradesh,Srikakulam,17-18,Male,Can do at least division,60.2
+2023,Andhra Pradesh,Srikakulam,17-18,Female,Can do at least division,53.7
+2023,Andhra Pradesh,Srikakulam,17-18,All,Can do at least division,57.1
+2023,Andhra Pradesh,Srikakulam,14-16,Male,Can read at least sentences in English,66.9
+2023,Andhra Pradesh,Srikakulam,14-16,Female,Can read at least sentences in English,75.9
+2023,Andhra Pradesh,Srikakulam,14-16,All,Can read at least sentences in English,71.1
+2023,Andhra Pradesh,Srikakulam,17-18,Male,Can read at least sentences in English,70.4
+2023,Andhra Pradesh,Srikakulam,17-18,Female,Can read at least sentences in English,83.1
+2023,Andhra Pradesh,Srikakulam,17-18,All,Can read at least sentences in English,76.4
+2023,Arunachal Pradesh,Papum Pare,14-16,Male,Can read at least Std II level text,70.0
+2023,Arunachal Pradesh,Papum Pare,14-16,Female,Can read at least Std II level text,52.6
+2023,Arunachal Pradesh,Papum Pare,14-16,All,Can read at least Std II level text,62.0
+2023,Arunachal Pradesh,Papum Pare,17-18,Male,Can read at least Std II level text,
+2023,Arunachal Pradesh,Papum Pare,17-18,Female,Can read at least Std II level text,
+2023,Arunachal Pradesh,Papum Pare,17-18,All,Can read at least Std II level text,72.2
+2023,Arunachal Pradesh,Papum Pare,14-16,Male,Can do at least division,33.1
+2023,Arunachal Pradesh,Papum Pare,14-16,Female,Can do at least division,29.7
+2023,Arunachal Pradesh,Papum Pare,14-16,All,Can do at least division,31.5
+2023,Arunachal Pradesh,Papum Pare,17-18,Male,Can do at least division,
+2023,Arunachal Pradesh,Papum Pare,17-18,Female,Can do at least division,
+2023,Arunachal Pradesh,Papum Pare,17-18,All,Can do at least division,32.5
+2023,Arunachal Pradesh,Papum Pare,14-16,Male,Can read at least sentences in English,81.1
+2023,Arunachal Pradesh,Papum Pare,14-16,Female,Can read at least sentences in English,75.7
+2023,Arunachal Pradesh,Papum Pare,14-16,All,Can read at least sentences in English,78.6
+2023,Arunachal Pradesh,Papum Pare,17-18,Male,Can read at least sentences in English,
+2023,Arunachal Pradesh,Papum Pare,17-18,Female,Can read at least sentences in English,
+2023,Arunachal Pradesh,Papum Pare,17-18,All,Can read at least sentences in English,78.0
+2023,Assam,Kamrup,14-16,Male,Can read at least Std II level text,49.1
+2023,Assam,Kamrup,14-16,Female,Can read at least Std II level text,62.7
+2023,Assam,Kamrup,14-16,All,Can read at least Std II level text,56.9
+2023,Assam,Kamrup,17-18,Male,Can read at least Std II level text,58.8
+2023,Assam,Kamrup,17-18,Female,Can read at least Std II level text,67.6
+2023,Assam,Kamrup,17-18,All,Can read at least Std II level text,63.8
+2023,Assam,Kamrup,14-16,Male,Can do at least division,21.6
+2023,Assam,Kamrup,14-16,Female,Can do at least division,17.2
+2023,Assam,Kamrup,14-16,All,Can do at least division,19.1
+2023,Assam,Kamrup,17-18,Male,Can do at least division,25.7
+2023,Assam,Kamrup,17-18,Female,Can do at least division,17.8
+2023,Assam,Kamrup,17-18,All,Can do at least division,21.2
+2023,Assam,Kamrup,14-16,Male,Can read at least sentences in English,47.1
+2023,Assam,Kamrup,14-16,Female,Can read at least sentences in English,49.8
+2023,Assam,Kamrup,14-16,All,Can read at least sentences in English,48.6
+2023,Assam,Kamrup,17-18,Male,Can read at least sentences in English,58.1
+2023,Assam,Kamrup,17-18,Female,Can read at least sentences in English,59.7
+2023,Assam,Kamrup,17-18,All,Can read at least sentences in English,59.0
+2023,Bihar,Muzaffarpur,14-16,Male,Can read at least Std II level text,73.2
+2023,Bihar,Muzaffarpur,14-16,Female,Can read at least Std II level text,67.0
+2023,Bihar,Muzaffarpur,14-16,All,Can read at least Std II level text,69.6
+2023,Bihar,Muzaffarpur,17-18,Male,Can read at least Std II level text,82.9
+2023,Bihar,Muzaffarpur,17-18,Female,Can read at least Std II level text,73.0
+2023,Bihar,Muzaffarpur,17-18,All,Can read at least Std II level text,77.0
+2023,Bihar,Muzaffarpur,14-16,Male,Can do at least division,69.0
+2023,Bihar,Muzaffarpur,14-16,Female,Can do at least division,52.9
+2023,Bihar,Muzaffarpur,14-16,All,Can do at least division,59.7
+2023,Bihar,Muzaffarpur,17-18,Male,Can do at least division,69.9
+2023,Bihar,Muzaffarpur,17-18,Female,Can do at least division,51.0
+2023,Bihar,Muzaffarpur,17-18,All,Can do at least division,58.6
+2023,Bihar,Muzaffarpur,14-16,Male,Can read at least sentences in English,58.2
+2023,Bihar,Muzaffarpur,14-16,Female,Can read at least sentences in English,45.5
+2023,Bihar,Muzaffarpur,14-16,All,Can read at least sentences in English,50.8
+2023,Bihar,Muzaffarpur,17-18,Male,Can read at least sentences in English,69.5
+2023,Bihar,Muzaffarpur,17-18,Female,Can read at least sentences in English,45.4
+2023,Bihar,Muzaffarpur,17-18,All,Can read at least sentences in English,55.1
+2023,Chhattisgarh,Gariaband,14-16,Male,Can read at least Std II level text,72.2
+2023,Chhattisgarh,Gariaband,14-16,Female,Can read at least Std II level text,80.2
+2023,Chhattisgarh,Gariaband,14-16,All,Can read at least Std II level text,76.9
+2023,Chhattisgarh,Gariaband,17-18,Male,Can read at least Std II level text,71.7
+2023,Chhattisgarh,Gariaband,17-18,Female,Can read at least Std II level text,79.1
+2023,Chhattisgarh,Gariaband,17-18,All,Can read at least Std II level text,75.9
+2023,Chhattisgarh,Gariaband,14-16,Male,Can do at least division,24.7
+2023,Chhattisgarh,Gariaband,14-16,Female,Can do at least division,29.8
+2023,Chhattisgarh,Gariaband,14-16,All,Can do at least division,27.7
+2023,Chhattisgarh,Gariaband,17-18,Male,Can do at least division,21.6
+2023,Chhattisgarh,Gariaband,17-18,Female,Can do at least division,25.7
+2023,Chhattisgarh,Gariaband,17-18,All,Can do at least division,23.9
+2023,Chhattisgarh,Gariaband,14-16,Male,Can read at least sentences in English,37.0
+2023,Chhattisgarh,Gariaband,14-16,Female,Can read at least sentences in English,48.9
+2023,Chhattisgarh,Gariaband,14-16,All,Can read at least sentences in English,44.0
+2023,Chhattisgarh,Gariaband,17-18,Male,Can read at least sentences in English,47.4
+2023,Chhattisgarh,Gariaband,17-18,Female,Can read at least sentences in English,51.8
+2023,Chhattisgarh,Gariaband,17-18,All,Can read at least sentences in English,49.9
+2023,Gujarat,Mahesana,14-16,Male,Can read at least Std II level text,85.1
+2023,Gujarat,Mahesana,14-16,Female,Can read at least Std II level text,91.4
+2023,Gujarat,Mahesana,14-16,All,Can read at least Std II level text,88.4
+2023,Gujarat,Mahesana,17-18,Male,Can read at least Std II level text,83.2
+2023,Gujarat,Mahesana,17-18,Female,Can read at least Std II level text,87.2
+2023,Gujarat,Mahesana,17-18,All,Can read at least Std II level text,85.2
+2023,Gujarat,Mahesana,14-16,Male,Can do at least division,54.3
+2023,Gujarat,Mahesana,14-16,Female,Can do at least division,51.7
+2023,Gujarat,Mahesana,14-16,All,Can do at least division,53.0
+2023,Gujarat,Mahesana,17-18,Male,Can do at least division,46.2
+2023,Gujarat,Mahesana,17-18,Female,Can do at least division,50.1
+2023,Gujarat,Mahesana,17-18,All,Can do at least division,48.2
+2023,Gujarat,Mahesana,14-16,Male,Can read at least sentences in English,63.1
+2023,Gujarat,Mahesana,14-16,Female,Can read at least sentences in English,62.3
+2023,Gujarat,Mahesana,14-16,All,Can read at least sentences in English,62.7
+2023,Gujarat,Mahesana,17-18,Male,Can read at least sentences in English,65.0
+2023,Gujarat,Mahesana,17-18,Female,Can read at least sentences in English,66.8
+2023,Gujarat,Mahesana,17-18,All,Can read at least sentences in English,65.9
+2023,Haryana,Sirsa,14-16,Male,Can read at least Std II level text,82.9
+2023,Haryana,Sirsa,14-16,Female,Can read at least Std II level text,90.2
+2023,Haryana,Sirsa,14-16,All,Can read at least Std II level text,86.6
+2023,Haryana,Sirsa,17-18,Male,Can read at least Std II level text,85.2
+2023,Haryana,Sirsa,17-18,Female,Can read at least Std II level text,90.3
+2023,Haryana,Sirsa,17-18,All,Can read at least Std II level text,87.9
+2023,Haryana,Sirsa,14-16,Male,Can do at least division,56.7
+2023,Haryana,Sirsa,14-16,Female,Can do at least division,66.6
+2023,Haryana,Sirsa,14-16,All,Can do at least division,61.8
+2023,Haryana,Sirsa,17-18,Male,Can do at least division,55.0
+2023,Haryana,Sirsa,17-18,Female,Can do at least division,62.3
+2023,Haryana,Sirsa,17-18,All,Can do at least division,58.8
+2023,Haryana,Sirsa,14-16,Male,Can read at least sentences in English,77.0
+2023,Haryana,Sirsa,14-16,Female,Can read at least sentences in English,80.7
+2023,Haryana,Sirsa,14-16,All,Can read at least sentences in English,78.9
+2023,Haryana,Sirsa,17-18,Male,Can read at least sentences in English,81.3
+2023,Haryana,Sirsa,17-18,Female,Can read at least sentences in English,84.2
+2023,Haryana,Sirsa,17-18,All,Can read at least sentences in English,82.8
+2023,Himachal Pradesh,Kangra,14-16,Male,Can read at least Std II level text,84.5
+2023,Himachal Pradesh,Kangra,14-16,Female,Can read at least Std II level text,92.7
+2023,Himachal Pradesh,Kangra,14-16,All,Can read at least Std II level text,88.6
+2023,Himachal Pradesh,Kangra,17-18,Male,Can read at least Std II level text,85.5
+2023,Himachal Pradesh,Kangra,17-18,Female,Can read at least Std II level text,91.9
+2023,Himachal Pradesh,Kangra,17-18,All,Can read at least Std II level text,88.6
+2023,Himachal Pradesh,Kangra,14-16,Male,Can do at least division,57.9
+2023,Himachal Pradesh,Kangra,14-16,Female,Can do at least division,63.1
+2023,Himachal Pradesh,Kangra,14-16,All,Can do at least division,60.5
+2023,Himachal Pradesh,Kangra,17-18,Male,Can do at least division,49.5
+2023,Himachal Pradesh,Kangra,17-18,Female,Can do at least division,51.3
+2023,Himachal Pradesh,Kangra,17-18,All,Can do at least division,50.4
+2023,Himachal Pradesh,Kangra,14-16,Male,Can read at least sentences in English,84.2
+2023,Himachal Pradesh,Kangra,14-16,Female,Can read at least sentences in English,90.4
+2023,Himachal Pradesh,Kangra,14-16,All,Can read at least sentences in English,87.3
+2023,Himachal Pradesh,Kangra,17-18,Male,Can read at least sentences in English,84.9
+2023,Himachal Pradesh,Kangra,17-18,Female,Can read at least sentences in English,84.2
+2023,Himachal Pradesh,Kangra,17-18,All,Can read at least sentences in English,84.6
+2023,Jammu and Kashmir,Anantnag,14-16,Male,Can read at least Std II level text,77.8
+2023,Jammu and Kashmir,Anantnag,14-16,Female,Can read at least Std II level text,75.5
+2023,Jammu and Kashmir,Anantnag,14-16,All,Can read at least Std II level text,76.5
+2023,Jammu and Kashmir,Anantnag,17-18,Male,Can read at least Std II level text,87.6
+2023,Jammu and Kashmir,Anantnag,17-18,Female,Can read at least Std II level text,72.5
+2023,Jammu and Kashmir,Anantnag,17-18,All,Can read at least Std II level text,78.5
+2023,Jammu and Kashmir,Anantnag,14-16,Male,Can do at least division,48.1
+2023,Jammu and Kashmir,Anantnag,14-16,Female,Can do at least division,33.2
+2023,Jammu and Kashmir,Anantnag,14-16,All,Can do at least division,39.3
+2023,Jammu and Kashmir,Anantnag,17-18,Male,Can do at least division,39.0
+2023,Jammu and Kashmir,Anantnag,17-18,Female,Can do at least division,25.0
+2023,Jammu and Kashmir,Anantnag,17-18,All,Can do at least division,30.5
+2023,Jammu and Kashmir,Anantnag,14-16,Male,Can read at least sentences in English,88.6
+2023,Jammu and Kashmir,Anantnag,14-16,Female,Can read at least sentences in English,86.2
+2023,Jammu and Kashmir,Anantnag,14-16,All,Can read at least sentences in English,87.2
+2023,Jammu and Kashmir,Anantnag,17-18,Male,Can read at least sentences in English,92.2
+2023,Jammu and Kashmir,Anantnag,17-18,Female,Can read at least sentences in English,82.2
+2023,Jammu and Kashmir,Anantnag,17-18,All,Can read at least sentences in English,86.1
+2023,Jharkhand,East Singhbhum,14-16,Male,Can read at least Std II level text,61.0
+2023,Jharkhand,East Singhbhum,14-16,Female,Can read at least Std II level text,54.0
+2023,Jharkhand,East Singhbhum,14-16,All,Can read at least Std II level text,57.6
+2023,Jharkhand,East Singhbhum,17-18,Male,Can read at least Std II level text,61.4
+2023,Jharkhand,East Singhbhum,17-18,Female,Can read at least Std II level text,65.8
+2023,Jharkhand,East Singhbhum,17-18,All,Can read at least Std II level text,63.4
+2023,Jharkhand,East Singhbhum,14-16,Male,Can do at least division,43.7
+2023,Jharkhand,East Singhbhum,14-16,Female,Can do at least division,37.5
+2023,Jharkhand,East Singhbhum,14-16,All,Can do at least division,40.7
+2023,Jharkhand,East Singhbhum,17-18,Male,Can do at least division,50.0
+2023,Jharkhand,East Singhbhum,17-18,Female,Can do at least division,34.8
+2023,Jharkhand,East Singhbhum,17-18,All,Can do at least division,42.8
+2023,Jharkhand,East Singhbhum,14-16,Male,Can read at least sentences in English,46.5
+2023,Jharkhand,East Singhbhum,14-16,Female,Can read at least sentences in English,35.3
+2023,Jharkhand,East Singhbhum,14-16,All,Can read at least sentences in English,41.1
+2023,Jharkhand,East Singhbhum,17-18,Male,Can read at least sentences in English,53.8
+2023,Jharkhand,East Singhbhum,17-18,Female,Can read at least sentences in English,44.1
+2023,Jharkhand,East Singhbhum,17-18,All,Can read at least sentences in English,49.2
+2023,Karnataka,Mysuru,14-16,Male,Can read at least Std II level text,57.4
+2023,Karnataka,Mysuru,14-16,Female,Can read at least Std II level text,76.1
+2023,Karnataka,Mysuru,14-16,All,Can read at least Std II level text,68.6
+2023,Karnataka,Mysuru,17-18,Male,Can read at least Std II level text,65.0
+2023,Karnataka,Mysuru,17-18,Female,Can read at least Std II level text,85.7
+2023,Karnataka,Mysuru,17-18,All,Can read at least Std II level text,77.6
+2023,Karnataka,Mysuru,14-16,Male,Can do at least division,32.1
+2023,Karnataka,Mysuru,14-16,Female,Can do at least division,42.7
+2023,Karnataka,Mysuru,14-16,All,Can do at least division,38.4
+2023,Karnataka,Mysuru,17-18,Male,Can do at least division,25.2
+2023,Karnataka,Mysuru,17-18,Female,Can do at least division,41.6
+2023,Karnataka,Mysuru,17-18,All,Can do at least division,35.2
+2023,Karnataka,Mysuru,14-16,Male,Can read at least sentences in English,52.8
+2023,Karnataka,Mysuru,14-16,Female,Can read at least sentences in English,63.0
+2023,Karnataka,Mysuru,14-16,All,Can read at least sentences in English,58.9
+2023,Karnataka,Mysuru,17-18,Male,Can read at least sentences in English,55.8
+2023,Karnataka,Mysuru,17-18,Female,Can read at least sentences in English,72.7
+2023,Karnataka,Mysuru,17-18,All,Can read at least sentences in English,66.1
+2023,Kerala,Ernakulam,14-16,Male,Can read at least Std II level text,79.8
+2023,Kerala,Ernakulam,14-16,Female,Can read at least Std II level text,89.1
+2023,Kerala,Ernakulam,14-16,All,Can read at least Std II level text,84.5
+2023,Kerala,Ernakulam,17-18,Male,Can read at least Std II level text,83.7
+2023,Kerala,Ernakulam,17-18,Female,Can read at least Std II level text,93.1
+2023,Kerala,Ernakulam,17-18,All,Can read at least Std II level text,88.4
+2023,Kerala,Ernakulam,14-16,Male,Can do at least division,49.0
+2023,Kerala,Ernakulam,14-16,Female,Can do at least division,60.6
+2023,Kerala,Ernakulam,14-16,All,Can do at least division,54.9
+2023,Kerala,Ernakulam,17-18,Male,Can do at least division,54.7
+2023,Kerala,Ernakulam,17-18,Female,Can do at least division,67.1
+2023,Kerala,Ernakulam,17-18,All,Can do at least division,60.8
+2023,Kerala,Ernakulam,14-16,Male,Can read at least sentences in English,93.2
+2023,Kerala,Ernakulam,14-16,Female,Can read at least sentences in English,96.5
+2023,Kerala,Ernakulam,14-16,All,Can read at least sentences in English,94.9
+2023,Kerala,Ernakulam,17-18,Male,Can read at least sentences in English,93.4
+2023,Kerala,Ernakulam,17-18,Female,Can read at least sentences in English,97.2
+2023,Kerala,Ernakulam,17-18,All,Can read at least sentences in English,95.3
+2023,Madhya Pradesh,Bhopal,14-16,Male,Can read at least Std II level text,60.0
+2023,Madhya Pradesh,Bhopal,14-16,Female,Can read at least Std II level text,67.4
+2023,Madhya Pradesh,Bhopal,14-16,All,Can read at least Std II level text,63.8
+2023,Madhya Pradesh,Bhopal,17-18,Male,Can read at least Std II level text,72.8
+2023,Madhya Pradesh,Bhopal,17-18,Female,Can read at least Std II level text,81.3
+2023,Madhya Pradesh,Bhopal,17-18,All,Can read at least Std II level text,76.9
+2023,Madhya Pradesh,Bhopal,14-16,Male,Can do at least division,35.3
+2023,Madhya Pradesh,Bhopal,14-16,Female,Can do at least division,41.5
+2023,Madhya Pradesh,Bhopal,14-16,All,Can do at least division,38.5
+2023,Madhya Pradesh,Bhopal,17-18,Male,Can do at least division,35.4
+2023,Madhya Pradesh,Bhopal,17-18,Female,Can do at least division,39.6
+2023,Madhya Pradesh,Bhopal,17-18,All,Can do at least division,37.4
+2023,Madhya Pradesh,Bhopal,14-16,Male,Can read at least sentences in English,46.0
+2023,Madhya Pradesh,Bhopal,14-16,Female,Can read at least sentences in English,49.2
+2023,Madhya Pradesh,Bhopal,14-16,All,Can read at least sentences in English,47.6
+2023,Madhya Pradesh,Bhopal,17-18,Male,Can read at least sentences in English,56.1
+2023,Madhya Pradesh,Bhopal,17-18,Female,Can read at least sentences in English,53.3
+2023,Madhya Pradesh,Bhopal,17-18,All,Can read at least sentences in English,54.7
+2023,Madhya Pradesh,Jabalpur,14-16,Male,Can read at least Std II level text,66.9
+2023,Madhya Pradesh,Jabalpur,14-16,Female,Can read at least Std II level text,70.8
+2023,Madhya Pradesh,Jabalpur,14-16,All,Can read at least Std II level text,69.0
+2023,Madhya Pradesh,Jabalpur,17-18,Male,Can read at least Std II level text,61.5
+2023,Madhya Pradesh,Jabalpur,17-18,Female,Can read at least Std II level text,69.7
+2023,Madhya Pradesh,Jabalpur,17-18,All,Can read at least Std II level text,66.6
+2023,Madhya Pradesh,Jabalpur,14-16,Male,Can do at least division,41.6
+2023,Madhya Pradesh,Jabalpur,14-16,Female,Can do at least division,37.1
+2023,Madhya Pradesh,Jabalpur,14-16,All,Can do at least division,39.1
+2023,Madhya Pradesh,Jabalpur,17-18,Male,Can do at least division,29.6
+2023,Madhya Pradesh,Jabalpur,17-18,Female,Can do at least division,33.0
+2023,Madhya Pradesh,Jabalpur,17-18,All,Can do at least division,31.7
+2023,Madhya Pradesh,Jabalpur,14-16,Male,Can read at least sentences in English,38.1
+2023,Madhya Pradesh,Jabalpur,14-16,Female,Can read at least sentences in English,36.4
+2023,Madhya Pradesh,Jabalpur,14-16,All,Can read at least sentences in English,37.2
+2023,Madhya Pradesh,Jabalpur,17-18,Male,Can read at least sentences in English,32.9
+2023,Madhya Pradesh,Jabalpur,17-18,Female,Can read at least sentences in English,32.8
+2023,Madhya Pradesh,Jabalpur,17-18,All,Can read at least sentences in English,32.8
+2023,Maharashtra,Nanded,14-16,Male,Can read at least Std II level text,73.6
+2023,Maharashtra,Nanded,14-16,Female,Can read at least Std II level text,78.5
+2023,Maharashtra,Nanded,14-16,All,Can read at least Std II level text,76.4
+2023,Maharashtra,Nanded,17-18,Male,Can read at least Std II level text,72.6
+2023,Maharashtra,Nanded,17-18,Female,Can read at least Std II level text,84.0
+2023,Maharashtra,Nanded,17-18,All,Can read at least Std II level text,79.0
+2023,Maharashtra,Nanded,14-16,Male,Can do at least division,35.2
+2023,Maharashtra,Nanded,14-16,Female,Can do at least division,36.0
+2023,Maharashtra,Nanded,14-16,All,Can do at least division,35.7
+2023,Maharashtra,Nanded,17-18,Male,Can do at least division,27.3
+2023,Maharashtra,Nanded,17-18,Female,Can do at least division,35.8
+2023,Maharashtra,Nanded,17-18,All,Can do at least division,32.1
+2023,Maharashtra,Nanded,14-16,Male,Can read at least sentences in English,50.8
+2023,Maharashtra,Nanded,14-16,Female,Can read at least sentences in English,50.5
+2023,Maharashtra,Nanded,14-16,All,Can read at least sentences in English,50.6
+2023,Maharashtra,Nanded,17-18,Male,Can read at least sentences in English,61.4
+2023,Maharashtra,Nanded,17-18,Female,Can read at least sentences in English,60.3
+2023,Maharashtra,Nanded,17-18,All,Can read at least sentences in English,60.8
+2023,Meghalaya,East Khasi Hills,14-16,Male,Can read at least Std II level text,80.1
+2023,Meghalaya,East Khasi Hills,14-16,Female,Can read at least Std II level text,87.5
+2023,Meghalaya,East Khasi Hills,14-16,All,Can read at least Std II level text,84.3
+2023,Meghalaya,East Khasi Hills,17-18,Male,Can read at least Std II level text,80.4
+2023,Meghalaya,East Khasi Hills,17-18,Female,Can read at least Std II level text,90.4
+2023,Meghalaya,East Khasi Hills,17-18,All,Can read at least Std II level text,86.8
+2023,Meghalaya,East Khasi Hills,14-16,Male,Can do at least division,35.6
+2023,Meghalaya,East Khasi Hills,14-16,Female,Can do at least division,39.3
+2023,Meghalaya,East Khasi Hills,14-16,All,Can do at least division,37.7
+2023,Meghalaya,East Khasi Hills,17-18,Male,Can do at least division,31.1
+2023,Meghalaya,East Khasi Hills,17-18,Female,Can do at least division,38.0
+2023,Meghalaya,East Khasi Hills,17-18,All,Can do at least division,35.5
+2023,Meghalaya,East Khasi Hills,14-16,Male,Can read at least sentences in English,79.4
+2023,Meghalaya,East Khasi Hills,14-16,Female,Can read at least sentences in English,83.5
+2023,Meghalaya,East Khasi Hills,14-16,All,Can read at least sentences in English,81.7
+2023,Meghalaya,East Khasi Hills,17-18,Male,Can read at least sentences in English,82.9
+2023,Meghalaya,East Khasi Hills,17-18,Female,Can read at least sentences in English,86.3
+2023,Meghalaya,East Khasi Hills,17-18,All,Can read at least sentences in English,85.1
+2023,Mizoram,Aizawl,14-16,Male,Can read at least Std II level text,76.3
+2023,Mizoram,Aizawl,14-16,Female,Can read at least Std II level text,85.6
+2023,Mizoram,Aizawl,14-16,All,Can read at least Std II level text,81.1
+2023,Mizoram,Aizawl,17-18,Male,Can read at least Std II level text,76.7
+2023,Mizoram,Aizawl,17-18,Female,Can read at least Std II level text,89.8
+2023,Mizoram,Aizawl,17-18,All,Can read at least Std II level text,83.6
+2023,Mizoram,Aizawl,14-16,Male,Can do at least division,39.9
+2023,Mizoram,Aizawl,14-16,Female,Can do at least division,48.9
+2023,Mizoram,Aizawl,14-16,All,Can do at least division,44.5
+2023,Mizoram,Aizawl,17-18,Male,Can do at least division,40.3
+2023,Mizoram,Aizawl,17-18,Female,Can do at least division,41.8
+2023,Mizoram,Aizawl,17-18,All,Can do at least division,41.1
+2023,Mizoram,Aizawl,14-16,Male,Can read at least sentences in English,83.3
+2023,Mizoram,Aizawl,14-16,Female,Can read at least sentences in English,86.8
+2023,Mizoram,Aizawl,14-16,All,Can read at least sentences in English,85.1
+2023,Mizoram,Aizawl,17-18,Male,Can read at least sentences in English,82.4
+2023,Mizoram,Aizawl,17-18,Female,Can read at least sentences in English,86.0
+2023,Mizoram,Aizawl,17-18,All,Can read at least sentences in English,84.3
+2023,Nagaland,Kohima,14-16,Male,Can read at least Std II level text,71.7
+2023,Nagaland,Kohima,14-16,Female,Can read at least Std II level text,83.7
+2023,Nagaland,Kohima,14-16,All,Can read at least Std II level text,78.9
+2023,Nagaland,Kohima,17-18,Male,Can read at least Std II level text,
+2023,Nagaland,Kohima,17-18,Female,Can read at least Std II level text,
+2023,Nagaland,Kohima,17-18,All,Can read at least Std II level text,
+2023,Nagaland,Kohima,14-16,Male,Can do at least division,31.4
+2023,Nagaland,Kohima,14-16,Female,Can do at least division,41.0
+2023,Nagaland,Kohima,14-16,All,Can do at least division,37.2
+2023,Nagaland,Kohima,17-18,Male,Can do at least division,
+2023,Nagaland,Kohima,17-18,Female,Can do at least division,
+2023,Nagaland,Kohima,17-18,All,Can do at least division,20.0
+2023,Nagaland,Kohima,14-16,Male,Can read at least sentences in English,84.6
+2023,Nagaland,Kohima,14-16,Female,Can read at least sentences in English,94.4
+2023,Nagaland,Kohima,14-16,All,Can read at least sentences in English,90.5
+2023,Nagaland,Kohima,17-18,Male,Can read at least sentences in English,
+2023,Nagaland,Kohima,17-18,Female,Can read at least sentences in English,
+2023,Nagaland,Kohima,17-18,All,Can read at least sentences in English,91.0
+2023,Odisha,Sambalpur,14-16,Male,Can read at least Std II level text,74.9
+2023,Odisha,Sambalpur,14-16,Female,Can read at least Std II level text,79.8
+2023,Odisha,Sambalpur,14-16,All,Can read at least Std II level text,77.4
+2023,Odisha,Sambalpur,17-18,Male,Can read at least Std II level text,73.4
+2023,Odisha,Sambalpur,17-18,Female,Can read at least Std II level text,81.1
+2023,Odisha,Sambalpur,17-18,All,Can read at least Std II level text,77.7
+2023,Odisha,Sambalpur,14-16,Male,Can do at least division,35.3
+2023,Odisha,Sambalpur,14-16,Female,Can do at least division,40.1
+2023,Odisha,Sambalpur,14-16,All,Can do at least division,37.8
+2023,Odisha,Sambalpur,17-18,Male,Can do at least division,27.7
+2023,Odisha,Sambalpur,17-18,Female,Can do at least division,37.3
+2023,Odisha,Sambalpur,17-18,All,Can do at least division,33.1
+2023,Odisha,Sambalpur,14-16,Male,Can read at least sentences in English,52.1
+2023,Odisha,Sambalpur,14-16,Female,Can read at least sentences in English,53.1
+2023,Odisha,Sambalpur,14-16,All,Can read at least sentences in English,52.6
+2023,Odisha,Sambalpur,17-18,Male,Can read at least sentences in English,53.2
+2023,Odisha,Sambalpur,17-18,Female,Can read at least sentences in English,56.6
+2023,Odisha,Sambalpur,17-18,All,Can read at least sentences in English,55.1
+2023,Punjab,S. A. S. Nagar,14-16,Male,Can read at least Std II level text,83.1
+2023,Punjab,S. A. S. Nagar,14-16,Female,Can read at least Std II level text,90.6
+2023,Punjab,S. A. S. Nagar,14-16,All,Can read at least Std II level text,87.2
+2023,Punjab,S. A. S. Nagar,17-18,Male,Can read at least Std II level text,87.2
+2023,Punjab,S. A. S. Nagar,17-18,Female,Can read at least Std II level text,90.2
+2023,Punjab,S. A. S. Nagar,17-18,All,Can read at least Std II level text,88.9
+2023,Punjab,S. A. S. Nagar,14-16,Male,Can do at least division,51.5
+2023,Punjab,S. A. S. Nagar,14-16,Female,Can do at least division,61.4
+2023,Punjab,S. A. S. Nagar,14-16,All,Can do at least division,56.9
+2023,Punjab,S. A. S. Nagar,17-18,Male,Can do at least division,57.4
+2023,Punjab,S. A. S. Nagar,17-18,Female,Can do at least division,59.3
+2023,Punjab,S. A. S. Nagar,17-18,All,Can do at least division,58.5
+2023,Punjab,S. A. S. Nagar,14-16,Male,Can read at least sentences in English,86.7
+2023,Punjab,S. A. S. Nagar,14-16,Female,Can read at least sentences in English,89.2
+2023,Punjab,S. A. S. Nagar,14-16,All,Can read at least sentences in English,88.1
+2023,Punjab,S. A. S. Nagar,17-18,Male,Can read at least sentences in English,93.9
+2023,Punjab,S. A. S. Nagar,17-18,Female,Can read at least sentences in English,91.6
+2023,Punjab,S. A. S. Nagar,17-18,All,Can read at least sentences in English,92.6
+2023,Rajasthan,Bhilwara,14-16,Male,Can read at least Std II level text,70.7
+2023,Rajasthan,Bhilwara,14-16,Female,Can read at least Std II level text,72.9
+2023,Rajasthan,Bhilwara,14-16,All,Can read at least Std II level text,71.9
+2023,Rajasthan,Bhilwara,17-18,Male,Can read at least Std II level text,81.6
+2023,Rajasthan,Bhilwara,17-18,Female,Can read at least Std II level text,81.6
+2023,Rajasthan,Bhilwara,17-18,All,Can read at least Std II level text,81.6
+2023,Rajasthan,Bhilwara,14-16,Male,Can do at least division,39.7
+2023,Rajasthan,Bhilwara,14-16,Female,Can do at least division,29.7
+2023,Rajasthan,Bhilwara,14-16,All,Can do at least division,34.3
+2023,Rajasthan,Bhilwara,17-18,Male,Can do at least division,43.8
+2023,Rajasthan,Bhilwara,17-18,Female,Can do at least division,35.8
+2023,Rajasthan,Bhilwara,17-18,All,Can do at least division,39.1
+2023,Rajasthan,Bhilwara,14-16,Male,Can read at least sentences in English,45.7
+2023,Rajasthan,Bhilwara,14-16,Female,Can read at least sentences in English,40.7
+2023,Rajasthan,Bhilwara,14-16,All,Can read at least sentences in English,43.0
+2023,Rajasthan,Bhilwara,17-18,Male,Can read at least sentences in English,56.4
+2023,Rajasthan,Bhilwara,17-18,Female,Can read at least sentences in English,45.1
+2023,Rajasthan,Bhilwara,17-18,All,Can read at least sentences in English,49.8
+2023,Tamil Nadu,Perambalur,14-16,Male,Can read at least Std II level text,72.2
+2023,Tamil Nadu,Perambalur,14-16,Female,Can read at least Std II level text,81.8
+2023,Tamil Nadu,Perambalur,14-16,All,Can read at least Std II level text,77.1
+2023,Tamil Nadu,Perambalur,17-18,Male,Can read at least Std II level text,80.1
+2023,Tamil Nadu,Perambalur,17-18,Female,Can read at least Std II level text,89.8
+2023,Tamil Nadu,Perambalur,17-18,All,Can read at least Std II level text,85.2
+2023,Tamil Nadu,Perambalur,14-16,Male,Can do at least division,50.3
+2023,Tamil Nadu,Perambalur,14-16,Female,Can do at least division,56.2
+2023,Tamil Nadu,Perambalur,14-16,All,Can do at least division,53.3
+2023,Tamil Nadu,Perambalur,17-18,Male,Can do at least division,46.4
+2023,Tamil Nadu,Perambalur,17-18,Female,Can do at least division,51.5
+2023,Tamil Nadu,Perambalur,17-18,All,Can do at least division,49.0
+2023,Tamil Nadu,Perambalur,14-16,Male,Can read at least sentences in English,75.6
+2023,Tamil Nadu,Perambalur,14-16,Female,Can read at least sentences in English,77.7
+2023,Tamil Nadu,Perambalur,14-16,All,Can read at least sentences in English,76.7
+2023,Tamil Nadu,Perambalur,17-18,Male,Can read at least sentences in English,80.3
+2023,Tamil Nadu,Perambalur,17-18,Female,Can read at least sentences in English,84.7
+2023,Tamil Nadu,Perambalur,17-18,All,Can read at least sentences in English,82.6
+2023,Telangana,Khammam,14-16,Male,Can read at least Std II level text,33.9
+2023,Telangana,Khammam,14-16,Female,Can read at least Std II level text,52.2
+2023,Telangana,Khammam,14-16,All,Can read at least Std II level text,42.2
+2023,Telangana,Khammam,17-18,Male,Can read at least Std II level text,39.6
+2023,Telangana,Khammam,17-18,Female,Can read at least Std II level text,62.9
+2023,Telangana,Khammam,17-18,All,Can read at least Std II level text,50.3
+2023,Telangana,Khammam,14-16,Male,Can do at least division,20.2
+2023,Telangana,Khammam,14-16,Female,Can do at least division,23.0
+2023,Telangana,Khammam,14-16,All,Can do at least division,21.5
+2023,Telangana,Khammam,17-18,Male,Can do at least division,12.9
+2023,Telangana,Khammam,17-18,Female,Can do at least division,24.1
+2023,Telangana,Khammam,17-18,All,Can do at least division,18.0
+2023,Telangana,Khammam,14-16,Male,Can read at least sentences in English,41.4
+2023,Telangana,Khammam,14-16,Female,Can read at least sentences in English,49.3
+2023,Telangana,Khammam,14-16,All,Can read at least sentences in English,45.0
+2023,Telangana,Khammam,17-18,Male,Can read at least sentences in English,32.9
+2023,Telangana,Khammam,17-18,Female,Can read at least sentences in English,51.4
+2023,Telangana,Khammam,17-18,All,Can read at least sentences in English,41.4
+2023,Tripura,South Tripura,14-16,Male,Can read at least Std II level text,66.5
+2023,Tripura,South Tripura,14-16,Female,Can read at least Std II level text,68.6
+2023,Tripura,South Tripura,14-16,All,Can read at least Std II level text,67.6
+2023,Tripura,South Tripura,17-18,Male,Can read at least Std II level text,76.3
+2023,Tripura,South Tripura,17-18,Female,Can read at least Std II level text,77.4
+2023,Tripura,South Tripura,17-18,All,Can read at least Std II level text,76.8
+2023,Tripura,South Tripura,14-16,Male,Can do at least division,39.8
+2023,Tripura,South Tripura,14-16,Female,Can do at least division,44.0
+2023,Tripura,South Tripura,14-16,All,Can do at least division,41.9
+2023,Tripura,South Tripura,17-18,Male,Can do at least division,50.5
+2023,Tripura,South Tripura,17-18,Female,Can do at least division,53.6
+2023,Tripura,South Tripura,17-18,All,Can do at least division,51.8
+2023,Tripura,South Tripura,14-16,Male,Can read at least sentences in English,61.1
+2023,Tripura,South Tripura,14-16,Female,Can read at least sentences in English,63.9
+2023,Tripura,South Tripura,14-16,All,Can read at least sentences in English,62.5
+2023,Tripura,South Tripura,17-18,Male,Can read at least sentences in English,70.4
+2023,Tripura,South Tripura,17-18,Female,Can read at least sentences in English,80.6
+2023,Tripura,South Tripura,17-18,All,Can read at least sentences in English,74.6
+2023,Uttarakhand,Tehri Garhwal,14-16,Male,Can read at least Std II level text,81.0
+2023,Uttarakhand,Tehri Garhwal,14-16,Female,Can read at least Std II level text,84.0
+2023,Uttarakhand,Tehri Garhwal,14-16,All,Can read at least Std II level text,82.6
+2023,Uttarakhand,Tehri Garhwal,17-18,Male,Can read at least Std II level text,80.7
+2023,Uttarakhand,Tehri Garhwal,17-18,Female,Can read at least Std II level text,90.1
+2023,Uttarakhand,Tehri Garhwal,17-18,All,Can read at least Std II level text,85.9
+2023,Uttarakhand,Tehri Garhwal,14-16,Male,Can do at least division,45.8
+2023,Uttarakhand,Tehri Garhwal,14-16,Female,Can do at least division,28.9
+2023,Uttarakhand,Tehri Garhwal,14-16,All,Can do at least division,36.9
+2023,Uttarakhand,Tehri Garhwal,17-18,Male,Can do at least division,36.9
+2023,Uttarakhand,Tehri Garhwal,17-18,Female,Can do at least division,26.9
+2023,Uttarakhand,Tehri Garhwal,17-18,All,Can do at least division,31.4
+2023,Uttarakhand,Tehri Garhwal,14-16,Male,Can read at least sentences in English,64.4
+2023,Uttarakhand,Tehri Garhwal,14-16,Female,Can read at least sentences in English,60.8
+2023,Uttarakhand,Tehri Garhwal,14-16,All,Can read at least sentences in English,62.5
+2023,Uttarakhand,Tehri Garhwal,17-18,Male,Can read at least sentences in English,65.2
+2023,Uttarakhand,Tehri Garhwal,17-18,Female,Can read at least sentences in English,56.0
+2023,Uttarakhand,Tehri Garhwal,17-18,All,Can read at least sentences in English,60.1
+2023,Uttar Pradesh,Hathras,14-16,Male,Can read at least Std II level text,71.2
+2023,Uttar Pradesh,Hathras,14-16,Female,Can read at least Std II level text,70.3
+2023,Uttar Pradesh,Hathras,14-16,All,Can read at least Std II level text,70.8
+2023,Uttar Pradesh,Hathras,17-18,Male,Can read at least Std II level text,81.8
+2023,Uttar Pradesh,Hathras,17-18,Female,Can read at least Std II level text,71.7
+2023,Uttar Pradesh,Hathras,17-18,All,Can read at least Std II level text,76.8
+2023,Uttar Pradesh,Hathras,14-16,Male,Can do at least division,62.1
+2023,Uttar Pradesh,Hathras,14-16,Female,Can do at least division,50.9
+2023,Uttar Pradesh,Hathras,14-16,All,Can do at least division,56.7
+2023,Uttar Pradesh,Hathras,17-18,Male,Can do at least division,61.4
+2023,Uttar Pradesh,Hathras,17-18,Female,Can do at least division,46.0
+2023,Uttar Pradesh,Hathras,17-18,All,Can do at least division,53.8
+2023,Uttar Pradesh,Hathras,14-16,Male,Can read at least sentences in English,57.7
+2023,Uttar Pradesh,Hathras,14-16,Female,Can read at least sentences in English,53.2
+2023,Uttar Pradesh,Hathras,14-16,All,Can read at least sentences in English,55.5
+2023,Uttar Pradesh,Hathras,17-18,Male,Can read at least sentences in English,68.1
+2023,Uttar Pradesh,Hathras,17-18,Female,Can read at least sentences in English,50.1
+2023,Uttar Pradesh,Hathras,17-18,All,Can read at least sentences in English,59.2
+2023,Uttar Pradesh,Varanasi,14-16,Male,Can read at least Std II level text,79.6
+2023,Uttar Pradesh,Varanasi,14-16,Female,Can read at least Std II level text,80.5
+2023,Uttar Pradesh,Varanasi,14-16,All,Can read at least Std II level text,80.1
+2023,Uttar Pradesh,Varanasi,17-18,Male,Can read at least Std II level text,87.6
+2023,Uttar Pradesh,Varanasi,17-18,Female,Can read at least Std II level text,83.7
+2023,Uttar Pradesh,Varanasi,17-18,All,Can read at least Std II level text,85.5
+2023,Uttar Pradesh,Varanasi,14-16,Male,Can do at least division,61.9
+2023,Uttar Pradesh,Varanasi,14-16,Female,Can do at least division,45.3
+2023,Uttar Pradesh,Varanasi,14-16,All,Can do at least division,53.4
+2023,Uttar Pradesh,Varanasi,17-18,Male,Can do at least division,58.5
+2023,Uttar Pradesh,Varanasi,17-18,Female,Can do at least division,49.9
+2023,Uttar Pradesh,Varanasi,17-18,All,Can do at least division,53.9
+2023,Uttar Pradesh,Varanasi,14-16,Male,Can read at least sentences in English,62.1
+2023,Uttar Pradesh,Varanasi,14-16,Female,Can read at least sentences in English,52.6
+2023,Uttar Pradesh,Varanasi,14-16,All,Can read at least sentences in English,57.2
+2023,Uttar Pradesh,Varanasi,17-18,Male,Can read at least sentences in English,65.4
+2023,Uttar Pradesh,Varanasi,17-18,Female,Can read at least sentences in English,58.3
+2023,Uttar Pradesh,Varanasi,17-18,All,Can read at least sentences in English,61.6
+2023,West Bengal,Cooch Behar,14-16,Male,Can read at least Std II level text,57.4
+2023,West Bengal,Cooch Behar,14-16,Female,Can read at least Std II level text,68.0
+2023,West Bengal,Cooch Behar,14-16,All,Can read at least Std II level text,63.3
+2023,West Bengal,Cooch Behar,17-18,Male,Can read at least Std II level text,61.3
+2023,West Bengal,Cooch Behar,17-18,Female,Can read at least Std II level text,73.9
+2023,West Bengal,Cooch Behar,17-18,All,Can read at least Std II level text,67.9
+2023,West Bengal,Cooch Behar,14-16,Male,Can do at least division,24.8
+2023,West Bengal,Cooch Behar,14-16,Female,Can do at least division,21.9
+2023,West Bengal,Cooch Behar,14-16,All,Can do at least division,23.1
+2023,West Bengal,Cooch Behar,17-18,Male,Can do at least division,16.6
+2023,West Bengal,Cooch Behar,17-18,Female,Can do at least division,20.3
+2023,West Bengal,Cooch Behar,17-18,All,Can do at least division,18.5
+2023,West Bengal,Cooch Behar,14-16,Male,Can read at least sentences in English,32.2
+2023,West Bengal,Cooch Behar,14-16,Female,Can read at least sentences in English,37.2
+2023,West Bengal,Cooch Behar,14-16,All,Can read at least sentences in English,35.0
+2023,West Bengal,Cooch Behar,17-18,Male,Can read at least sentences in English,41.8
+2023,West Bengal,Cooch Behar,17-18,Female,Can read at least sentences in English,42.7
+2023,West Bengal,Cooch Behar,17-18,All,Can read at least sentences in English,42.3
