@@ -24,7 +24,7 @@ export default function LandingPage() {
       <div className="flex flex-col sm:flex-row gap-4 w-full max-w-sm">
         <button
           id="btn-take-assessment"
-          onClick={() => navigate('/assessment/setup')}
+          onClick={() => navigate('/assessment')}
           className="flex-1 flex items-center justify-center gap-2 bg-blue-500 hover:bg-blue-400 active:scale-95 text-white font-semibold py-4 px-6 rounded-2xl shadow-lg shadow-blue-500/30 transition-all duration-150 cursor-pointer"
         >
           <ClipboardList size={20} />

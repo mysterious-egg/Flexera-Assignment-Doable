@@ -11,6 +11,12 @@ import {
   Info,
 } from 'lucide-react'
 import ASERInsightsSection from '../components/ASERInsightsSection'
+import {
+  demoSchoolSignals,
+  enrichSchoolSignals,
+  getLiveSignalSummary,
+  getPrioritySchools,
+} from '../utils/liveData'
 // ── Small reusable primitives ──────────────────────────────────────────────
 
 function SectionLabel({ children, variant = 'default' }) {
@@ -67,6 +73,9 @@ function DividerCard() {
 
 export default function DEODashboard() {
   const navigate = useNavigate()
+  const schools = enrichSchoolSignals(demoSchoolSignals)
+  const liveSummary = getLiveSignalSummary(demoSchoolSignals)
+  const prioritySchools = getPrioritySchools(demoSchoolSignals)
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900">
@@ -166,33 +175,76 @@ export default function DEODashboard() {
             labelVariant="live"
             icon={Activity}
             title="DOABLE Live Assessment Signals"
-            subtitle="Illustrative school-level signals generated from the DOABLE assessment model."
+            subtitle="Illustrative demo signals showing how frequent adaptive assessments could surface current school-level learning risk."
           />
 
-          {/* Summary stat placeholders */}
+          <div className="flex items-start gap-3 bg-blue-500/5 border border-blue-500/20 rounded-xl p-4 mb-6">
+            <Info size={16} className="text-blue-400 flex-shrink-0 mt-0.5" />
+            <p className="text-blue-300/80 text-sm leading-relaxed">
+              Demo data for the product prototype — separate from the historical ASER dataset. A school is marked <span className="text-red-400 font-semibold">Critical</span> if either Reading or Arithmetic is below 40%.
+            </p>
+          </div>
+
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-6">
             {[
-              { label: 'Schools Assessed', icon: BookOpen },
-              { label: 'Students Assessed', icon: Activity },
-              { label: 'Avg. Reading Level', icon: BarChart2 },
-              { label: 'Avg. Arithmetic Level', icon: BarChart2 },
-            ].map(({ label, icon: Icon }) => (
+              { label: 'Schools Assessed', value: liveSummary.schoolsAssessed, icon: BookOpen },
+              { label: 'Students Assessed', value: liveSummary.studentsAssessed, icon: Activity },
+              { label: 'Avg. Reading', value: `${liveSummary.avgReading}%`, icon: BarChart2 },
+              { label: 'Avg. Arithmetic', value: `${liveSummary.avgArithmetic}%`, icon: BarChart2 },
+            ].map(({ label, value, icon: Icon }) => (
               <div
                 key={label}
                 className="bg-slate-800/60 border border-blue-500/15 rounded-2xl p-4 flex flex-col items-center gap-2 text-center"
               >
-                <Icon className="text-blue-500/40" size={20} />
-                <span className="text-slate-600 text-2xl font-bold">—</span>
+                <Icon className="text-blue-400" size={20} />
+                <span className="text-white text-2xl font-bold">{value}</span>
                 <span className="text-slate-500 text-xs">{label}</span>
               </div>
             ))}
           </div>
 
-          <EmptyStateCard
-            icon={Activity}
-            message="No school-level assessment data yet."
-            subMessage="Once students complete assessments, aggregated school-level signals will appear here."
-          />
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            {schools.map((school) => {
+              const statusStyles = {
+                critical: 'border-red-500/40 bg-red-500/5 shadow-[0_0_28px_rgba(239,68,68,0.08)]',
+                watch: 'border-amber-500/30 bg-amber-500/5',
+                stable: 'border-green-500/25 bg-green-500/5',
+              }
+              const statusText = {
+                critical: 'text-red-400 bg-red-500/15 border-red-500/30',
+                watch: 'text-amber-400 bg-amber-500/15 border-amber-500/30',
+                stable: 'text-green-400 bg-green-500/15 border-green-500/30',
+              }
+
+              return (
+                <div
+                  key={school.id}
+                  className={`rounded-2xl border p-5 transition-all ${statusStyles[school.riskStatus]}`}
+                >
+                  <div className="flex items-start justify-between gap-4 mb-5">
+                    <div>
+                      <h3 className="text-white font-semibold leading-snug">{school.name}</h3>
+                      <p className="text-slate-500 text-xs mt-1">{school.studentsAssessed} students assessed</p>
+                    </div>
+                    <span className={`px-2.5 py-1 rounded-full border text-xs font-bold uppercase tracking-wide ${statusText[school.riskStatus]}`}>
+                      {school.riskStatus}
+                    </span>
+                  </div>
+
+                  <div className="grid grid-cols-2 gap-3">
+                    <div className="bg-slate-900/35 rounded-xl p-3">
+                      <p className="text-slate-500 text-xs mb-1">Reading</p>
+                      <p className="text-white text-xl font-bold">{school.reading}%</p>
+                    </div>
+                    <div className="bg-slate-900/35 rounded-xl p-3">
+                      <p className="text-slate-500 text-xs mb-1">Arithmetic</p>
+                      <p className="text-white text-xl font-bold">{school.arithmetic}%</p>
+                    </div>
+                  </div>
+                </div>
+              )
+            })}
+          </div>
         </section>
 
         {/* ══════════════════════════════════════════════════════════════════
@@ -203,18 +255,47 @@ export default function DEODashboard() {
           className="bg-slate-800/40 border border-slate-700 rounded-3xl p-6 sm:p-8 mb-4"
         >
           <SectionHeader
-            label="Action Queue"
+            label="Action Queue · Rule-Based"
             labelVariant="default"
             icon={AlertTriangle}
             title="Priority Action Queue"
-            subtitle="Schools requiring the most immediate attention based on current assessment signals."
+            subtitle="Top three schools ranked by lowest combined Reading and Arithmetic score. No AI ranking is used."
           />
 
-          <EmptyStateCard
-            icon={Clock}
-            message="Priority queue is empty."
-            subMessage="Schools will appear here ranked by urgency once assessment signals are available."
-          />
+          <div className="flex flex-col gap-3">
+            {prioritySchools.map((school, index) => {
+              const weakestArea = school.reading <= school.arithmetic ? 'Reading' : 'Arithmetic'
+              const weakestScore = Math.min(school.reading, school.arithmetic)
+
+              return (
+                <div
+                  key={school.id}
+                  className="flex flex-col sm:flex-row sm:items-center gap-4 bg-slate-800/60 border border-slate-700 rounded-2xl p-5"
+                >
+                  <div className="w-11 h-11 rounded-xl bg-red-500/10 border border-red-500/25 text-red-400 flex items-center justify-center font-black text-lg flex-shrink-0">
+                    #{index + 1}
+                  </div>
+                  <div className="flex-1">
+                    <h3 className="text-white font-semibold">{school.name}</h3>
+                    <p className="text-slate-500 text-sm mt-1">
+                      Combined score: <span className="text-slate-300 font-medium">{school.combinedScore}%</span>
+                      {' · '}Lowest area: <span className="text-red-400 font-medium">{weakestArea} ({weakestScore}%)</span>
+                    </p>
+                  </div>
+                  <div className="grid grid-cols-2 gap-2 sm:min-w-[190px]">
+                    <div className="bg-slate-900/40 rounded-lg px-3 py-2 text-center">
+                      <p className="text-slate-500 text-[11px]">Reading</p>
+                      <p className="text-white font-bold">{school.reading}%</p>
+                    </div>
+                    <div className="bg-slate-900/40 rounded-lg px-3 py-2 text-center">
+                      <p className="text-slate-500 text-[11px]">Arithmetic</p>
+                      <p className="text-white font-bold">{school.arithmetic}%</p>
+                    </div>
+                  </div>
+                </div>
+              )
+            })}
+          </div>
         </section>
 
       </main>

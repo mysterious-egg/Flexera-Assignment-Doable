@@ -10,7 +10,7 @@ export default function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<LandingPage />} />
-        <Route path="/assessment/setup" element={<StudentSetup />} />
+        {/* <Route path="/assessment" element={<StudentSetup />} /> */}
         <Route path="/assessment" element={<Assessment />} />
         <Route path="/assessment/result" element={<AssessmentResult />} />
         <Route path="/deo-dashboard" element={<DEODashboard />} />
